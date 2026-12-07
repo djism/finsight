@@ -223,3 +223,59 @@ if __name__ == "__main__":
     print(analyst_output.bear_case[:300])
 
     print("\n✅ Analyst Agent working correctly!")
+
+# ══════════════════════════════════════════════════════════════════════════════
+# v2: grounded analyst. Emits atomic claims, each citing evidence passage IDs.
+# ══════════════════════════════════════════════════════════════════════════════
+
+GROUNDED_SYSTEM_PROMPT = """You are a senior equity research analyst. You write investment memos as a list of
+ATOMIC CLAIMS. Every claim is checked by an automated verifier against the passages it cites.
+
+Rules:
+- Each claim states ONE fact or ONE judgment, in one sentence.
+- Each claim MUST cite 1-3 passage IDs (e.g. "xbrl:Revenue:FY2025", "mdna:4") that directly support it.
+- Copy numbers exactly as the cited passage states them (you may round, e.g. $402.8 billion -> $402.8 billion or $403 billion).
+- Do NOT do arithmetic. If a growth rate or margin is not in a passage, do not state it.
+- Do NOT state stock prices, valuations, price targets, market share or analyst ratings unless a passage states them.
+- Always say which period a number belongs to (e.g. "fiscal 2025", "Q3 2026", "nine months ended September 30, 2026").
+- Return only JSON."""
+
+GROUNDED_PROMPT = """Write an investment memo for {ticker} ({company}) using ONLY these evidence passages.
+
+{evidence}
+
+Return JSON:
+{{"recommendation": "BUY|HOLD|SELL|INSUFFICIENT_DATA",
+  "claims": [{{"id": "c1", "section": "summary|bull|bear", "text": "...", "cites": ["passage-id"]}}]}}
+
+Write {n_claims} claims: about half "summary", the rest split between "bull" and "bear".
+At least 4 claims must come from the latest filing's MD&A passages (mdna:*), which cover the most recent quarter.
+Pick BUY, HOLD or SELL; use INSUFFICIENT_DATA only if the passages contain no financial results."""
+
+
+def run_grounded_analyst(ticker: str, company: str, passages, client=None, n_claims: int = 12) -> dict:
+    """
+    Returns {"recommendation": str, "claims": [Claim], "raw": str, "parse_ok": bool}.
+    The analyst sees exactly the passages the verifier will check against.
+    """
+    from backend.llm import LLMClient
+    from backend.verify.judge import render_evidence
+    from backend.verify.models import Claim
+
+    client = client or LLMClient()
+    messages = [
+        {"role": "system", "content": GROUNDED_SYSTEM_PROMPT},
+        {"role": "user", "content": GROUNDED_PROMPT.format(
+            ticker=ticker, company=company, evidence=render_evidence(passages), n_claims=n_claims)},
+    ]
+    raw = client.chat(messages, max_tokens=3000, json_mode=True)
+    try:
+        data = json.loads(clean_json_response(raw))
+        claims = [Claim(id=c.get("id") or f"c{i + 1}", text=c["text"], cites=list(c.get("cites") or []),
+                        section=c.get("section", "summary"))
+                  for i, c in enumerate(data.get("claims", [])) if c.get("text")]
+        rec = str(data.get("recommendation", "INSUFFICIENT_DATA")).upper()
+        return {"recommendation": rec, "claims": claims, "raw": raw, "parse_ok": True}
+    except (json.JSONDecodeError, KeyError, TypeError):
+        # Fail closed: no claims means nothing to show as "verified".
+        return {"recommendation": "INSUFFICIENT_DATA", "claims": [], "raw": raw, "parse_ok": False}

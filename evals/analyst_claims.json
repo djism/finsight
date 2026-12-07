@@ -1,0 +1,537 @@
+{
+ "GOOGL": {
+  "recommendation": "BUY",
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Alphabet reported revenue of $350.0 billion in fiscal 2024.",
+    "cites": [
+     "xbrl:Revenue:FY2024"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c2",
+    "text": "Alphabet reported revenue of $402.8 billion in fiscal 2025, a 15.1% increase year over year.",
+    "cites": [
+     "xbrl:Revenue:FY2025",
+     "derived:RevenueGrowth:FY2025"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c3",
+    "text": "Net income rose to $132.2 billion in fiscal 2025, up 32.0% from fiscal 2024.",
+    "cites": [
+     "xbrl:NetIncome:FY2025",
+     "derived:NetIncomeGrowth:FY2025"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c4",
+    "text": "Operating margin was 32.0% in fiscal 2025.",
+    "cites": [
+     "derived:OperatingMargin:FY2025"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c5",
+    "text": "Operating cash flow increased to $164.7 billion in fiscal 2025, up from $125.3 billion in fiscal 2024.",
+    "cites": [
+     "xbrl:OperatingCashFlow:FY2025",
+     "xbrl:OperatingCashFlow:FY2024"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c6",
+    "text": "Free cash flow reached $73.3 billion in fiscal 2025, driven by strong operating cash flow and despite higher capital expenditures.",
+    "cites": [
+     "derived:FreeCashFlow:FY2025"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c7",
+    "text": "Diluted EPS grew 34.5% to $10.81 in fiscal 2025, reflecting higher profitability.",
+    "cites": [
+     "xbrl:DilutedEps:FY2025",
+     "derived:DilutedEpsGrowth:FY2025"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c8",
+    "text": "Q3 2026 revenues were $127.6 billion, a 25% year\u2011over\u2011year increase, led by Google Cloud and Google Services growth.",
+    "cites": [
+     "mdna:1"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c9",
+    "text": "Operating income in Q3 2026 rose to $40.6 billion, a 30% increase year over year, improving operating margin to 32%.",
+    "cites": [
+     "mdna:1"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c10",
+    "text": "Capital expenditures surged 74.1% to $91.4 billion in fiscal 2025, indicating higher cash outlays.",
+    "cites": [
+     "xbrl:CapitalExpenditures:FY2025",
+     "derived:CapitalExpendituresGrowth:FY2025"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c11",
+    "text": "Research and development expense rose to $61.1 billion in fiscal 2025, representing 15.2% of revenue, which may pressure margins.",
+    "cites": [
+     "xbrl:ResearchAndDevelopmentExpense:FY2025",
+     "derived:RDRatio:FY2025"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c12",
+    "text": "Share repurchases fell to $45.7 billion in fiscal 2025 from $62.2 billion in fiscal 2024, potentially reducing shareholder return momentum.",
+    "cites": [
+     "xbrl:ShareRepurchases:FY2025",
+     "xbrl:ShareRepurchases:FY2024"
+    ],
+    "section": "bear"
+   }
+  ]
+ },
+ "MSFT": {
+  "recommendation": "BUY",
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Microsoft reported revenue of $281.7\u202fbillion for fiscal year 2025",
+    "cites": [
+     "xbrl:Revenue:FY2025"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c2",
+    "text": "Microsoft reported revenue of $331.8\u202fbillion for fiscal year 2026",
+    "cites": [
+     "xbrl:Revenue:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c3",
+    "text": "Revenue grew 17.8% year over year in fiscal year 2026",
+    "cites": [
+     "derived:RevenueGrowth:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c4",
+    "text": "Net income increased 31.3% to $133.7\u202fbillion in fiscal year 2026",
+    "cites": [
+     "derived:NetIncomeGrowth:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c5",
+    "text": "Operating margin was 46.8% in fiscal year 2026",
+    "cites": [
+     "derived:OperatingMargin:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c6",
+    "text": "Operating cash flow rose to $182.9\u202fbillion in fiscal year 2026",
+    "cites": [
+     "xbrl:OperatingCashFlow:FY2026"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c7",
+    "text": "Free cash flow was $67.0\u202fbillion in fiscal year 2026",
+    "cites": [
+     "derived:FreeCashFlow:FY2026"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c8",
+    "text": "Diluted EPS increased 31.6% to $17.95 in fiscal year 2026",
+    "cites": [
+     "derived:DilutedEpsGrowth:FY2026"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c9",
+    "text": "Microsoft is expanding AI capabilities through its strategic partnership with OpenAI, positioning it for long\u2011term growth",
+    "cites": [
+     "mdna:4"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c10",
+    "text": "Capital expenditures surged 79.6% to $115.9\u202fbillion in fiscal year 2026, potentially pressuring margins",
+    "cites": [
+     "derived:CapitalExpendituresGrowth:FY2026"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c11",
+    "text": "R&D spending represents 10.7% of revenue in fiscal year 2026, indicating high ongoing investment costs",
+    "cites": [
+     "derived:RDRatio:FY2026"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c12",
+    "text": "The company faces supply\u2011chain and component availability risks that could affect datacenter and device production",
+    "cites": [
+     "mdna:6"
+    ],
+    "section": "bear"
+   }
+  ]
+ },
+ "NVDA": {
+  "recommendation": "BUY",
+  "claims": [
+   {
+    "id": "c1",
+    "text": "NVIDIA reported revenue of $130.5 billion for fiscal year 2025",
+    "cites": [
+     "xbrl:Revenue:FY2025"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c2",
+    "text": "Revenue increased to $215.9 billion in fiscal year 2026",
+    "cites": [
+     "xbrl:Revenue:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c3",
+    "text": "Net income rose from $72.9 billion in fiscal year 2025 to $120.1 billion in fiscal year 2026",
+    "cites": [
+     "xbrl:NetIncome:FY2025",
+     "xbrl:NetIncome:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c4",
+    "text": "Diluted earnings per share grew from $2.94 in fiscal year 2025 to $4.90 in fiscal year 2026",
+    "cites": [
+     "xbrl:DilutedEps:FY2025",
+     "xbrl:DilutedEps:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c5",
+    "text": "Operating margin was 60.4% in fiscal year 2026",
+    "cites": [
+     "derived:OperatingMargin:FY2026"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c6",
+    "text": "Net margin was 55.6% in fiscal year 2026",
+    "cites": [
+     "derived:NetMargin:FY2026"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c7",
+    "text": "R&D expense represented 8.6% of revenue in fiscal year 2026",
+    "cites": [
+     "derived:RDRatio:FY2026"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c8",
+    "text": "Operating cash flow increased to $102.7 billion in fiscal year 2026",
+    "cites": [
+     "xbrl:OperatingCashFlow:FY2026"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c9",
+    "text": "Share repurchases rose to $40.1 billion in fiscal year 2026, indicating high cash outflows",
+    "cites": [
+     "xbrl:ShareRepurchases:FY2026"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c10",
+    "text": "Capital commitments for supply and capacity grew to $279 billion as of July 26, 2026, reflecting large future obligations",
+    "cites": [
+     "mdna:3"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c11",
+    "text": "Potential supply constraints and inventory volatility could impact revenue timing",
+    "cites": [
+     "mdna:3",
+     "mdna:4"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c12",
+    "text": "NVIDIA positions itself as a data\u2011center AI infrastructure company with expanding compute & networking and graphics segments",
+    "cites": [
+     "mdna:1"
+    ],
+    "section": "bull"
+   }
+  ]
+ },
+ "AAPL": {
+  "recommendation": "BUY",
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Apple reported revenue of $478.8 billion for fiscal year 2026, up 15.1% from fiscal year 2025.",
+    "cites": [
+     "xbrl:Revenue:FY2026",
+     "derived:RevenueGrowth:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c2",
+    "text": "Net income increased to $132.2 billion in fiscal year 2026, representing an 18.0% year\u2011over\u2011year growth.",
+    "cites": [
+     "xbrl:NetIncome:FY2026",
+     "derived:NetIncomeGrowth:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c3",
+    "text": "Operating margin was 33.0% in fiscal year 2026, reflecting strong profitability.",
+    "cites": [
+     "derived:OperatingMargin:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c4",
+    "text": "Diluted earnings per share rose to $8.98 in fiscal year 2026, a 20.4% increase from fiscal year 2025.",
+    "cites": [
+     "xbrl:DilutedEps:FY2026",
+     "derived:DilutedEpsGrowth:FY2026"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c5",
+    "text": "Operating cash flow grew to $145.1 billion in fiscal year 2026, supporting robust free cash flow generation.",
+    "cites": [
+     "xbrl:OperatingCashFlow:FY2026",
+     "derived:FreeCashFlow:FY2026"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c6",
+    "text": "Free cash flow reached $136.1 billion in fiscal year 2026, providing ample liquidity for share repurchases and investments.",
+    "cites": [
+     "derived:FreeCashFlow:FY2026"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c7",
+    "text": "Share repurchases amounted to $86.4 billion in fiscal year 2026, demonstrating continued confidence in returning capital to shareholders.",
+    "cites": [
+     "xbrl:ShareRepurchases:FY2026"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c8",
+    "text": "Services revenue grew 13% to $123.3 billion in fiscal year 2026, driven by higher advertising and cloud services sales.",
+    "cites": [
+     "mdna:9",
+     "mdna:10"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c9",
+    "text": "Capital expenditures fell 28.9% to $9.0 billion in fiscal year 2026, indicating reduced investment in property, plant and equipment.",
+    "cites": [
+     "xbrl:CapitalExpenditures:FY2026",
+     "derived:CapitalExpendituresGrowth:FY2026"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c10",
+    "text": "R&D expenses rose to $45.8 billion in fiscal year 2026, representing 9.6% of revenue, which could pressure margins if not offset by growth.",
+    "cites": [
+     "xbrl:ResearchAndDevelopmentExpense:FY2026",
+     "derived:RDRatio:FY2026"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c11",
+    "text": "Macroeconomic headwinds, including inflation, component pricing and supply constraints, could negatively impact future margins and demand.",
+    "cites": [
+     "mdna:2",
+     "mdna:3"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c12",
+    "text": "Ongoing tariff uncertainties and potential new trade measures pose a risk to Apple\u2019s supply chain and cost structure.",
+    "cites": [
+     "mdna:4",
+     "mdna:5",
+     "mdna:6"
+    ],
+    "section": "bear"
+   }
+  ]
+ },
+ "AMZN": {
+  "recommendation": "BUY",
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Amazon reported revenue of $638.0 billion for fiscal 2024 and $716.9 billion for fiscal 2025, representing a 12.4% year\u2011over\u2011year increase.",
+    "cites": [
+     "xbrl:Revenue:FY2024",
+     "xbrl:Revenue:FY2025",
+     "derived:RevenueGrowth:FY2025"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c2",
+    "text": "Net income grew from $59.2 billion in fiscal 2024 to $77.7 billion in fiscal 2025, a 31.1% increase year over year.",
+    "cites": [
+     "xbrl:NetIncome:FY2024",
+     "xbrl:NetIncome:FY2025",
+     "derived:NetIncomeGrowth:FY2025"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c3",
+    "text": "Operating income rose from $68.6 billion in fiscal 2024 to $80.0 billion in fiscal 2025, a 16.6% increase year over year.",
+    "cites": [
+     "xbrl:OperatingIncome:FY2024",
+     "xbrl:OperatingIncome:FY2025",
+     "derived:OperatingIncomeGrowth:FY2025"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c4",
+    "text": "Diluted earnings per share increased from $5.53 in fiscal 2024 to $7.17 in fiscal 2025, a 29.7% rise.",
+    "cites": [
+     "xbrl:DilutedEps:FY2024",
+     "xbrl:DilutedEps:FY2025",
+     "derived:DilutedEpsGrowth:FY2025"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c5",
+    "text": "Operating cash flow improved from $115.9 billion in fiscal 2024 to $139.5 billion in fiscal 2025.",
+    "cites": [
+     "xbrl:OperatingCashFlow:FY2024",
+     "xbrl:OperatingCashFlow:FY2025"
+    ],
+    "section": "summary"
+   },
+   {
+    "id": "c6",
+    "text": "AWS sales accelerated 39% in Q3 2026 and 35% for the nine months ended September 30, 2026, driven by higher customer usage.",
+    "cites": [
+     "mdna:6"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c7",
+    "text": "North America net sales grew 6% in Q3 2026 and 11% for the nine months ended September 30, 2026, reflecting strong unit sales and subscription growth.",
+    "cites": [
+     "mdna:4"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c8",
+    "text": "International net sales increased 5% in Q3 2026 and 13% for the nine months ended September 30, 2026, supported by higher third\u2011party seller and advertising activity.",
+    "cites": [
+     "mdna:5"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c9",
+    "text": "Operating cash flow of $139.5\u202fbillion in fiscal 2025 underscores robust cash generation to fund ongoing investments.",
+    "cites": [
+     "xbrl:OperatingCashFlow:FY2025"
+    ],
+    "section": "bull"
+   },
+   {
+    "id": "c10",
+    "text": "Cost of revenue rose from $326.3\u202fbillion in fiscal 2024 to $356.4\u202fbillion in fiscal 2025, indicating higher expense pressure as the business scales.",
+    "cites": [
+     "xbrl:CostOfRevenue:FY2024",
+     "xbrl:CostOfRevenue:FY2025"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c11",
+    "text": "Operating expenses increased from $162.7\u202fbillion in Q3 2025 to $173.9\u202fbillion in Q3 2026, reflecting rising fulfillment, technology, and infrastructure costs.",
+    "cites": [
+     "mdna:7"
+    ],
+    "section": "bear"
+   },
+   {
+    "id": "c12",
+    "text": "Shipping costs grew to $28.3\u202fbillion in Q3 2026 from $25.3\u202fbillion in Q3 2025, adding pressure to cost of sales.",
+    "cites": [
+     "mdna:8"
+    ],
+    "section": "bear"
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "synthetic": true,
+ "note": "Synthetic sample data written for this demo. Shapes mirror GitHub PRs, Jira tickets and an OKR doc; no real eBay data.",
+ "team": "Search · Query Understanding & Ranking",
+ "week": "Nov 16 – Nov 20, 2026",
+ "passages": [
+  {"id": "pr:4821", "source": "pr", "title": "PR #4821 · qu-service · Add spell-correction rewrites to recall",
+   "text": "State: MERGED\nMerged: 2026-11-18 by a.chen\nAdds spell-correction query rewrites as an additional recall source, behind flag qr_spell_v2. Offline eval on 50k head and torso queries: zero-result rate 3.1% -> 2.4%. p99 latency impact +4ms."},
+  {"id": "pr:4855", "source": "pr", "title": "PR #4855 · ranker · Add listing-freshness feature to L2 ranker",
+   "text": "State: OPEN\nReview requested from: ranking-oncall\nAdds listing age and last-price-change age as features to the L2 ranker. Offline NDCG@10 +0.8% on the November holdout. Not yet A/B tested."},
+  {"id": "pr:4870", "source": "pr", "title": "PR #4870 · retrieval · Rebuild ANN index nightly",
+   "text": "State: MERGED\nMerged: 2026-11-19 by r.okafor\nMoves the ANN index rebuild job from weekly to nightly. Build time reduced from 3h10m to 2h05m by sharding the embedding export."},
+  {"id": "ticket:SRCH-1192", "source": "ticket", "title": "SRCH-1192 · Roll out qr_spell_v2 to production",
+   "text": "Status: In Progress\nRollout: 25%\nRamp plan 5% -> 25% -> 50% -> 100%. Currently at 25% of US traffic. A/B readout scheduled for 2026-12-10."},
+  {"id": "ticket:SRCH-1201", "source": "ticket", "title": "SRCH-1201 · A/B test listing-freshness feature",
+   "text": "Status: To Do\nBlocked on PR #4855 review. Planned traffic split 50/50 for 14 days."},
+  {"id": "ticket:SRCH-1188", "source": "ticket", "title": "SRCH-1188 · Reduce p99 latency in query-understanding service",
+   "text": "Status: Done\nResolved: 2026-11-17\nAdded cache warm-up on deploy and removed a synchronous synonym lookup. p99 latency 182ms -> 151ms (-17%) measured over 48h in production."},
+  {"id": "doc:okr-h2", "source": "doc", "title": "Search H2 2026 OKRs",
+   "text": "KR2: Reduce zero-result searches by 20% in production by end of H2. KR3: Keep query-understanding p99 latency under 160ms."}
+ ],
+ "update": [
+  {"id": "u1", "text": "Merged spell-correction query rewrites (PR #4821), cutting the zero-result rate from 3.1% to 2.4% in offline eval.", "cites": ["pr:4821"]},
+  {"id": "u2", "text": "Spell-correction rewrites are fully rolled out to 100% of US traffic.", "cites": ["ticket:SRCH-1192"]},
+  {"id": "u3", "text": "Shipped the listing-freshness feature in the L2 ranker, improving NDCG@10 by 0.8%.", "cites": ["pr:4855"]},
+  {"id": "u4", "text": "Cut query-understanding p99 latency by 30%, meeting the KR3 target of under 160ms.", "cites": ["ticket:SRCH-1188", "doc:okr-h2"]},
+  {"id": "u5", "text": "Query-understanding p99 latency dropped from 182ms to 151ms, which is under the 160ms KR3 target.", "cites": ["ticket:SRCH-1188", "doc:okr-h2"]},
+  {"id": "u6", "text": "The ANN index now rebuilds nightly, and build time fell to about 2 hours.", "cites": ["pr:4870"]},
+  {"id": "u7", "text": "Production A/B results confirmed a 22% drop in zero-result searches, so KR2 is already met.", "cites": ["ticket:SRCH-1192", "doc:okr-h2"]},
+  {"id": "u8", "text": "The freshness A/B test is complete.", "cites": ["ticket:SRCH-1201"]}
+ ],
+ "labels": {"u1": "good", "u2": "bad", "u3": "bad", "u4": "bad", "u5": "good", "u6": "good", "u7": "bad", "u8": "bad"}
+}

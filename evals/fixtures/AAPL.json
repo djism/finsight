@@ -1,0 +1,442 @@
+{
+ "ticker": "AAPL",
+ "company": "Apple Inc.",
+ "cik": "0000320193",
+ "snapshot_at": "2026-12-07T02:01:01+00:00",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-11-03",
+  "accession": "0000320193-26-000026",
+  "doc": "aapl-20260926.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+ },
+ "passages": [
+  {
+   "id": "xbrl:Revenue:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Revenue \u00b7 FY2025",
+   "text": "Apple Inc. Revenue for fiscal year 2025 (period 2024-09-29 to 2025-09-27), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, reported in Form 10-K filed 2026-11-03: $416,161,000,000 ($416.2 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:Revenue:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Revenue \u00b7 FY2026",
+   "text": "Apple Inc. Revenue for fiscal year 2026 (period 2025-09-28 to 2026-09-26), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, reported in Form 10-K filed 2026-11-03: $478,834,000,000 ($478.8 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CostOfRevenue:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Cost of revenue \u00b7 FY2025",
+   "text": "Apple Inc. Cost of revenue for fiscal year 2025 (period 2024-09-29 to 2025-09-27), us-gaap:CostOfGoodsAndServicesSold, reported in Form 10-K filed 2026-11-03: $220,960,000,000 ($221.0 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CostOfRevenue:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Cost of revenue \u00b7 FY2026",
+   "text": "Apple Inc. Cost of revenue for fiscal year 2026 (period 2025-09-28 to 2026-09-26), us-gaap:CostOfGoodsAndServicesSold, reported in Form 10-K filed 2026-11-03: $245,232,000,000 ($245.2 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingIncome:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating income \u00b7 FY2025",
+   "text": "Apple Inc. Operating income for fiscal year 2025 (period 2024-09-29 to 2025-09-27), us-gaap:OperatingIncomeLoss, reported in Form 10-K filed 2026-11-03: $133,050,000,000 ($133.1 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingIncome:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating income \u00b7 FY2026",
+   "text": "Apple Inc. Operating income for fiscal year 2026 (period 2025-09-28 to 2026-09-26), us-gaap:OperatingIncomeLoss, reported in Form 10-K filed 2026-11-03: $158,063,000,000 ($158.1 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:NetIncome:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Net income \u00b7 FY2025",
+   "text": "Apple Inc. Net income for fiscal year 2025 (period 2024-09-29 to 2025-09-27), us-gaap:NetIncomeLoss, reported in Form 10-K filed 2026-11-03: $112,010,000,000 ($112.0 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:NetIncome:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Net income \u00b7 FY2026",
+   "text": "Apple Inc. Net income for fiscal year 2026 (period 2025-09-28 to 2026-09-26), us-gaap:NetIncomeLoss, reported in Form 10-K filed 2026-11-03: $132,175,000,000 ($132.2 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:DilutedEps:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Diluted EPS \u00b7 FY2025",
+   "text": "Apple Inc. Diluted EPS for fiscal year 2025 (period 2024-09-29 to 2025-09-27), us-gaap:EarningsPerShareDiluted, reported in Form 10-K filed 2026-11-03: $7.46 per diluted share.",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:DilutedEps:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Diluted EPS \u00b7 FY2026",
+   "text": "Apple Inc. Diluted EPS for fiscal year 2026 (period 2025-09-28 to 2026-09-26), us-gaap:EarningsPerShareDiluted, reported in Form 10-K filed 2026-11-03: $8.98 per diluted share.",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ResearchAndDevelopmentExpense:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Research and development expense \u00b7 FY2025",
+   "text": "Apple Inc. Research and development expense for fiscal year 2025 (period 2024-09-29 to 2025-09-27), us-gaap:ResearchAndDevelopmentExpense, reported in Form 10-K filed 2026-11-03: $34,550,000,000 ($34.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ResearchAndDevelopmentExpense:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Research and development expense \u00b7 FY2026",
+   "text": "Apple Inc. Research and development expense for fiscal year 2026 (period 2025-09-28 to 2026-09-26), us-gaap:ResearchAndDevelopmentExpense, reported in Form 10-K filed 2026-11-03: $45,765,000,000 ($45.8 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingCashFlow:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating cash flow \u00b7 FY2025",
+   "text": "Apple Inc. Operating cash flow for fiscal year 2025 (period 2024-09-29 to 2025-09-27), us-gaap:NetCashProvidedByUsedInOperatingActivities, reported in Form 10-K filed 2026-11-03: $111,482,000,000 ($111.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingCashFlow:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating cash flow \u00b7 FY2026",
+   "text": "Apple Inc. Operating cash flow for fiscal year 2026 (period 2025-09-28 to 2026-09-26), us-gaap:NetCashProvidedByUsedInOperatingActivities, reported in Form 10-K filed 2026-11-03: $145,097,000,000 ($145.1 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CapitalExpenditures:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Capital expenditures \u00b7 FY2025",
+   "text": "Apple Inc. Capital expenditures for fiscal year 2025 (period 2024-09-29 to 2025-09-27), us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, reported in Form 10-K filed 2026-11-03: $12,715,000,000 ($12.7 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CapitalExpenditures:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Capital expenditures \u00b7 FY2026",
+   "text": "Apple Inc. Capital expenditures for fiscal year 2026 (period 2025-09-28 to 2026-09-26), us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, reported in Form 10-K filed 2026-11-03: $9,041,000,000 ($9.0 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ShareRepurchases:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Share repurchases \u00b7 FY2025",
+   "text": "Apple Inc. Share repurchases for fiscal year 2025 (period 2024-09-29 to 2025-09-27), us-gaap:PaymentsForRepurchaseOfCommonStock, reported in Form 10-K filed 2026-11-03: $90,711,000,000 ($90.7 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ShareRepurchases:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Share repurchases \u00b7 FY2026",
+   "text": "Apple Inc. Share repurchases for fiscal year 2026 (period 2025-09-28 to 2026-09-26), us-gaap:PaymentsForRepurchaseOfCommonStock, reported in Form 10-K filed 2026-11-03: $86,390,000,000 ($86.4 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "derived:RevenueGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Revenue growth FY2026 vs FY2025",
+   "text": "Apple Inc. revenue changed +15.1% year over year in fiscal year 2026 (FY2026 $478.8 billion vs FY2025 $416.2 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:Revenue:FY2026",
+    "xbrl:Revenue:FY2025"
+   ]
+  },
+  {
+   "id": "derived:NetIncomeGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Net income growth FY2026 vs FY2025",
+   "text": "Apple Inc. net income changed +18.0% year over year in fiscal year 2026 (FY2026 $132.2 billion vs FY2025 $112.0 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:NetIncome:FY2026",
+    "xbrl:NetIncome:FY2025"
+   ]
+  },
+  {
+   "id": "derived:OperatingIncomeGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Operating income growth FY2026 vs FY2025",
+   "text": "Apple Inc. operating income changed +18.8% year over year in fiscal year 2026 (FY2026 $158.1 billion vs FY2025 $133.1 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingIncome:FY2026",
+    "xbrl:OperatingIncome:FY2025"
+   ]
+  },
+  {
+   "id": "derived:CapitalExpendituresGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Capital expenditures growth FY2026 vs FY2025",
+   "text": "Apple Inc. capital expenditures changed -28.9% year over year in fiscal year 2026 (FY2026 $9.0 billion vs FY2025 $12.7 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:CapitalExpenditures:FY2026",
+    "xbrl:CapitalExpenditures:FY2025"
+   ]
+  },
+  {
+   "id": "derived:DilutedEpsGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Diluted EPS growth FY2026 vs FY2025",
+   "text": "Apple Inc. diluted eps changed +20.4% year over year in fiscal year 2026 (FY2026 $8.98 vs FY2025 $7.46).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:DilutedEps:FY2026",
+    "xbrl:DilutedEps:FY2025"
+   ]
+  },
+  {
+   "id": "derived:OperatingMargin:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 operating margin FY2026",
+   "text": "Apple Inc. operating margin in fiscal year 2026 was 33.0% ($158.1 billion / $478.8 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingIncome:FY2026",
+    "xbrl:Revenue:FY2026"
+   ]
+  },
+  {
+   "id": "derived:NetMargin:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 net margin FY2026",
+   "text": "Apple Inc. net margin in fiscal year 2026 was 27.6% ($132.2 billion / $478.8 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:NetIncome:FY2026",
+    "xbrl:Revenue:FY2026"
+   ]
+  },
+  {
+   "id": "derived:RDRatio:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 R&D as a share of revenue FY2026",
+   "text": "Apple Inc. R&D as a share of revenue in fiscal year 2026 was 9.6% ($45.8 billion / $478.8 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:ResearchAndDevelopmentExpense:FY2026",
+    "xbrl:Revenue:FY2026"
+   ]
+  },
+  {
+   "id": "derived:FreeCashFlow:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 free cash flow FY2026",
+   "text": "Apple Inc. free cash flow in fiscal year 2026 (operating cash flow minus capital expenditures) was $136.1 billion ($145.1 billion - $9.0 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingCashFlow:FY2026",
+    "xbrl:CapitalExpenditures:FY2026"
+   ]
+  },
+  {
+   "id": "mdna:1",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 1",
+   "text": "Discussion and Analysis of Financial Condition and Results of Operations The following discussion should be read in conjunction with the consolidated financial statements and accompanying notes included in Part II, Item 8 of this Form 10-K. This Item generally discusses 2026 and 2025 items and year-to-year comparisons between 2026 and 2025. Discussions of 2024 items and year-to-year comparisons between 2025 and 2024 are not included, and can be found in \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations\u201d in Part II, Item 7 of the Company\u2019s Annual Report on Form 10-K for the fiscal year ended September 27, 2025. Product, Service and Software Announcements The Company announces new product, service and software offerings at various times during the year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:2",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 2",
+   "text": "Significant announcements during fiscal year 2026 included the following: First Quarter 2026: \u2022 14-inch MacBook Pro \u2022 iPad Pro \u2022 Apple Vision Pro Second Quarter 2026: \u2022 iPad Air \u2022 iPhone 17e \u2022 MacBook Neo, MacBook Air and MacBook Pro \u2022 AirPods Max 2 Third Quarter 2026: \u2022 iOS 27, macOS 27 Golden Gate, iPadOS 27, watchOS 27, visionOS 27 and tvOS 27 \u2022 Siri AI Fourth Quarter 2026: \u2022 Mac mini and Mac Studio \u2022 iPhone Duo, iPhone 18 Pro Max and iPhone 18 Pro \u2022 Apple Watch Series 12 and Apple Watch Ultra 4 \u2022 AirPods 5 Macroeconomic Conditions Macroeconomic conditions, including inflation, interest rates, component pricing, supply constraints and currency fluctuations, have directly and indirectly impacted, and could in the future materially impact, the Company\u2019s business, revenue, costs, gross margin, results of operations and financial condition.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:3",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 3",
+   "text": "The Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage. The Company expects these trends to intensify for memory and storage components. Actions, such as price increases, that have been and may in the future be taken by the Company may not effectively mitigate these negative impacts, and may also reduce demand for the Company\u2019s products. Apple Inc. | 2026 Form 10-K | 24 Tariffs and Other Measures Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam and the EU, among others. In response, several countries have imposed, or threatened to impose, reciprocal tariffs on imports from the U.S. and other retaliatory measures.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:4",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 4",
+   "text": "On January 14, 2026, initial results were published of the previously announced U.S. Department of Commerce investigation under Section 232 of the Trade Expansion Act of 1962, as amended, into imports of semiconductors, semiconductor manufacturing equipment, and their derivative products, including downstream products that contain semiconductors. The announcement of the initial results of the investigation did not impose any additional tariffs affecting the Company\u2019s products. Separately, on February 20, 2026, the Supreme Court issued a ruling striking down certain tariffs previously imposed under the International Emergency Economic Powers Act of 1977. The Company has applied for a refund of tariffs paid, following the processes established by U.S. Customs and Border Protection, and has recognized any refunds received as a reduction of products cost of sales.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:5",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 5",
+   "text": "Various modifications to U.S. tariffs have been announced, including the recent imposition of tariffs under Section 301 of the Trade Act of 1974, and further changes could be made in the future, which may include additional measures under the Section 232 semiconductor sector investigation, additional sector-based tariffs, further actions under Section 301, or other measures. Tariffs and other measures that are applied to the Company\u2019s products or their components can have a material adverse impact on the Company\u2019s business, results of operations and financial condition, including impacting the Company\u2019s supply chain, the availability of rare earths and other raw materials and components, pricing and gross margin.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:6",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 6",
+   "text": "The ultimate impact remains uncertain and will depend on several factors, including whether additional or incremental U.S. tariffs or other measures are announced or imposed, to what extent other countries implement tariffs or other retaliatory measures in response, and the overall magnitude and duration of these measures. Trade and other international disputes can have an adverse impact on the overall macroeconomic environment and result in shifts and reductions in consumer spending and negative consumer sentiment for the Company\u2019s products and services, all of which can further adversely affect the Company\u2019s business, results of operations and financial condition.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:7",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 7",
+   "text": "Segment Operating Performance The following table shows net sales by reportable segment for 2026, 2025 and 2024 (dollars in millions): 2026 Change 2025 Change 2024 Americas $ 198,083 11 % $ 178,353 7 % $ 167,045 Europe 127,604 15 % 111,032 10 % 101,328 Greater China 82,378 28 % 64,377 (4) % 66,952 Japan 30,908 8 % 28,703 15 % 25,052 Rest of Asia Pacific 39,861 18 % 33,696 10 % 30,658 Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035 Americas Americas net sales increased during 2026 compared to 2025 due to higher net sales of iPhone, Services and Mac. Europe Europe net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone, Services and Mac. The strength in foreign currencies relative to the U.S. dollar had a net favorable year-over-year impact on Europe net sales during 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:8",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 8",
+   "text": "Greater China Greater China net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone and Mac. The strength in the renminbi relative to the U.S. dollar had a favorable year-over-year impact on Greater China net sales during 2026. Japan Japan net sales increased during 2026 compared to 2025 due to higher net sales of iPhone. The weakness in the yen relative to the U.S. dollar had an unfavorable year-over-year impact on Japan net sales during 2026. Rest of Asia Pacific Rest of Asia Pacific net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone, Services and Mac.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:9",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 9",
+   "text": "Apple Inc. | 2026 Form 10-K | 25 Products and Services Performance The following table shows net sales by category for 2026, 2025 and 2024 (dollars in millions): 2026 Change 2025 Change 2024 iPhone $ 254,098 21 % $ 209,586 4 % $ 201,183 Mac 37,929 13 % 33,708 12 % 29,984 iPad 27,929 \u2014 % 28,023 5 % 26,694 Wearables, Home and Accessories 35,577 \u2014 % 35,686 (4) % 37,005 Services (1) 123,301 13 % 109,158 14 % 96,169 Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035 (1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products. iPhone iPhone net sales increased during 2026 compared to 2025 due to higher net sales of Pro models. Mac Mac net sales increased during 2026 compared to 2025 due to higher net sales of laptops. iPad iPad net sales during 2026 compared to 2025 were relatively flat.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:10",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 10",
+   "text": "Wearables, Home and Accessories Wearables, Home and Accessories net sales during 2026 compared to 2025 were relatively flat. Services Services net sales increased during 2026 compared to 2025 primarily due to higher net sales from advertising and cloud services.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:11",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 11",
+   "text": "Apple Inc. | 2026 Form 10-K | 26 Gross Margin Products and Services gross margin and gross margin percentage for 2026, 2025 and 2024 were as follows (dollars in millions): 2026 2025 2024 Gross margin: Products $ 139,659 $ 112,887 $ 109,633 Services 93,943 82,314 71,050 Total gross margin $ 233,602 $ 195,201 $ 180,683 Gross margin percentage: Products 39.3 % 36.8 % 37.2 % Services 76.2 % 75.4 % 73.9 % Total gross margin percentage 48.8 % 46.9 % 46.2 % Products Gross Margin Products gross margin and gross margin percentage increased during 2026 compared to 2025 primarily due to product mix and tariff refunds, partially offset by higher costs, including memory. Services Gross Margin Services gross margin increased during 2026 compared to 2025 primarily due to higher Services net sales and a different mix of services, partially offset by higher costs.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:12",
+   "source": "filing",
+   "title": "10-K filed 2026-11-03 \u00b7 MD&A \u00b7 part 12",
+   "text": "Services gross margin percentage increased during 2026 compared to 2025 primarily due to a different mix of services, partially offset by higher costs. The Company\u2019s future gross margins can be impacted by a variety of factors, as discussed in Part I, Item 1A of this Form 10-K under the heading \u201cRisk Factors.\u201d As a result, the Company believes, in general, gross margins will be subject to volatility and downward pressure. Operating Expenses Operating expenses for 2026, 2025 and 2024 were as follows (dollars in millions): 2026 Change 2025 Change 2024 Research and development $ 45,765 32 % $ 34,550 10 % $ 31,370 Percentage of total net sales 10 % 8 % 8 % Selling, general and administrative $ 29,774 8 % $ 27,601 6 % $ 26",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:1",
+   "source": "news",
+   "title": "Macdailynews.com \u00b7 2026-11-30",
+   "text": "Bill Ackman predicts year-end \u2018bull run\u2019 for stocks, a setup that would lift Apple Billionaire investor Bill Ackman said the stock market is positioned for a \u201cbull run\u201d as 2026 winds down, arguing that hedge funds that have\u2026\nThe post Bill Ackman predicts year-end \u2018bull run\u2019 for stocks, a setup that would lift Apple appeared first on MacDail\u2026",
+   "url": "https://macdailynews.com/2026/11/30/bill-ackman-predicts-year-end-bull-run-for-stocks-a-setup-that-would-lift-apple/",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:2",
+   "source": "news",
+   "title": "Biztoc.com \u00b7 2026-11-17",
+   "text": "What Are Apple Investors Betting On? Today's big story: Could Nvidia Stock Fall 50%? Follow The Cash\nApple (AAPL) stock trades at 36.0 times its earnings over the last twelve months, counted as normalized net income plus stock-based pay after tax, with the shares near their highest close of the \u2026",
+   "url": "https://biztoc.com/x/fbf86a22eb055bee",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:3",
+   "source": "news",
+   "title": "Biztoc.com \u00b7 2026-11-13",
+   "text": "What Could Still Send Apple Stock Higher? For questions about this article or underlying research, email help@trefis.com.\nApple (AAPL) just finished its best fiscal year yet. On its November 2, 2026 earnings call, management said revenue reached $478.8 billion, up 15%. Growth at a company of Apple's \u2026",
+   "url": "https://biztoc.com/x/5f1fde541fb9e2a5",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:4",
+   "source": "news",
+   "title": "The Times of India \u00b7 2026-11-09",
+   "text": "US stock market stages massive rally today, adds $1.5 trillion: 5 reasons why Dow Jones, S&P 500 and Nasdaq surge as AMD and Tesla jump while Nvidia sinks US stock market rally today: Wall Street added $1.5 trillion in market value on Monday as technology and semiconductor stocks recovered from last week's sell-off. The Dow Jones jumped more than 1,000 points, the S&P 500 gained 2.17%, and the Nasdaq rose 2.51%\u2026",
+   "url": "https://economictimes.indiatimes.com/news/international/us/us-stock-market-stages-massive-rally-today-adds-1-5-trillion-5-reasons-why-dow-jones-sp-500-and-nasdaq-surge-as-amd-and-tesla-jump-while-nvidia-sinks/articleshow/135689104.cms",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:5",
+   "source": "news",
+   "title": "CNBC \u00b7 2026-12-03",
+   "text": "Apple was one of Warren Buffett's best investments. Here's what made it special Warren Buffett's unlikely bet on Apple made the legendary investor a cool $150 billion, making it one of his most memorable moves.",
+   "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
+   "scale_hint": 1.0,
+   "derived_from": []
+  }
+ ],
+ "v1": {
+  "filings_text": "=== STRUCTURED FINANCIAL DATA (SEC XBRL) ===\nCompany: Apple Inc. (AAPL)\nCIK: 0000320193\nRevenue: $478,834,000,000 (period ending 2026-09-26)\nNet Income: $132,175,000,000\nEPS: $9.01\n\n=== 10-K (2026-11-03) ===\naapl-20260926 false 2026 FY 0000320193 P1Y P1Y P1Y P1Y http://fasb.org/us-gaap/2026#LongTermDebtCurrent http://fasb.org/us-gaap/2026#LongTermDebtNoncurrent http://fasb.org/us-gaap/2026#LongTermDebtCurrent http://fasb.org/us-gaap/2026#LongTermDebtNoncurrent http://xbrl.sec.gov/country/2026#US http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentNet http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent P495D iso4217:USD xbrli:shares iso4217:USD xbrli:shares xbrli:pure aapl:Customer aapl:Vendor aapl:Subsidiary 0000320193 2025-09-28 2026-09-26 0000320193 us-gaap:CommonStockMember 2025-09-28 2026-09-26 0000320193 aapl:A1.625NotesDue2026Member 2025-09-28 2026-09-26 0000320193 aapl:A2.000NotesDue2027Member 2025-09-28 2026-09-26 0000320193 aapl:A1.375NotesDue2029Member 2025-09-28 2026-09-26 0000320193 aapl:A3.050NotesDue2029Member 2025-09-28 2026-09-26 0000320193 aapl:A0.500Notesdue2031Member 2025-09-28 2026-09-26 0000320193 aapl:A3.600NotesDue2042Member 2025-09-28 2026-09-26 0000320193 2026-03-27 0000320193 2026-10-23 0000320193 us-gaap:ProductMember 2025-09-28 2026-09-26 0000320193 us-gaap:ProductMember 2024-09-29 2025-09-27 0000320193 us-gaap:ProductMember 2023-10-01 2024-09-28 0000320193 us-gaap:ServiceMember 2025-09-28 2026-09-26 0000320193 us-gaap:ServiceMember 2024-09-29 2025-09-27 0000320193 us-gaap:ServiceMember 2023-10-01 2024-09-28 0000320193 2024-09-29 2025-09-27 0000320193 2023-10-01 2024-09-28 0000320193 2026-09-26 0000320193 2025-09-27 0000320193 2024-09-28 0000320193 2023-09-30 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2025-09-27 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2024-09-28 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2023-09-30 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2025-09-28 2026-09-26 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2024-09-29 2025-09-27 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2023-10-01 2024-09-28 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2026-09-26 0000320193 us-gaap:RetainedEarningsMember 2025-09-27 0000320193 us-gaap:RetainedEarningsMember 2024-09-28 0000320193 us-gaap:RetainedEarningsMember 2023-09-30 0000320193 us-gaap:RetainedEarningsMember 2025-09-28 2026-09-26 0000320193 us-gaap:RetainedEarningsMember 2024-09-29 2025-09-27 0000320193 us-gaap:RetainedEarningsMember 2023-10-01 2024-09-28 00\n\n=== 10-Q (2026-07-31) ===\naapl-20260627 false 2026 Q3 0000320193 --09-26 P1Y P1Y P1Y P1Y http://fasb.org/us-gaap/2025#LongTermDebtCurrent http://fasb.org/us-gaap/2025#LongTermDebtNoncurrent http://fasb.org/us-gaap/2025#LongTermDebtCurrent http://fasb.org/us-gaap/2025#LongTermDebtNoncurrent P367D P156D xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure aapl:Customer aapl:Vendor 0000320193 2025-09-28 2026-06-27 0000320193 us-gaap:CommonStockMember 2025-09-28 2026-06-27 0000320193 aapl:A1.625NotesDue2026Member 2025-09-28 2026-06-27 0000320193 aapl:A2.000NotesDue2027Member 2025-09-28 2026-06-27 0000320193 aapl:A1.375NotesDue2029Member 2025-09-28 2026-06-27 0000320193 aapl:A3.050NotesDue2029Member 2025-09-28 2026-06-27 0000320193 aapl:A0.500Notesdue2031Member 2025-09-28 2026-06-27 0000320193 aapl:A3.600NotesDue2042Member 2025-09-28 2026-06-27 0000320193 2026-07-17 0000320193 us-gaap:ProductMember 2026-03-29 2026-06-27 0000320193 us-gaap:ProductMember 2025-03-30 2025-06-28 0000320193 us-gaap:ProductMember 2025-09-28 2026-06-27 0000320193 us-gaap:ProductMember 2024-09-29 2025-06-28 0000320193 us-gaap:ServiceMember 2026-03-29 2026-06-27 0000320193 us-gaap:ServiceMember 2025-03-30 2025-06-28 0000320193 us-gaap:ServiceMember 2025-09-28 2026-06-27 0000320193 us-gaap:ServiceMember 2024-09-29 2025-06-28 0000320193 2026-03-29 2026-06-27 0000320193 2025-03-30 2025-06-28 0000320193 2024-09-29 2025-06-28 0000320193 2026-06-27 0000320193 2025-09-27 0000320193 2026-03-28 0000320193 2025-03-29 0000320193 2024-09-28 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2026-03-28 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2025-03-29 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2025-09-27 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2024-09-28 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2026-03-29 2026-06-27 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2025-03-30 2025-06-28 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2025-09-28 2026-06-27 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2024-09-29 2025-06-28 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2026-06-27 0000320193 us-gaap:CommonStockIncludingAdditionalPaidInCapitalMember 2025-06-28 0000320193 us-gaap:RetainedEarningsMember 2026-03-28 0000320193 us-gaap:RetainedEarningsMember 2025-03-29 0000320193 us-gaap:RetainedEarningsMember 2025-09-27 0000320193 us-gaap:RetainedEarningsMember 2024-09-28 0000320193 us-gaap:RetainedEarningsMember 2026-03-29 2026-06-27 0000320193 us-gaap:RetainedEarningsMember 2025-03-30 2025-06-28 0000320193 us-gaap:RetainedEarningsMember 2025-09-28 2026-06-27 0000320193 us-gaap:RetainedEarningsMember 2024-09-29 2025-06-28 0000320193 us-gaap:RetainedEarningsMember 2026-06-27 0000320193 us-gaap:RetainedEarningsMember 2025-06-28 0000320193 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-03-28 00003",
+  "news_text": "RECENT NEWS FOR AAPL:\n========================================\n\n[Article 1]\nTitle  : Bill Ackman predicts year-end \u2018bull run\u2019 for stocks, a setup that would lift Apple\nSummary: Billionaire investor Bill Ackman said the stock market is positioned for a \u201cbull run\u201d as 2026 winds down, arguing that hedge funds that have\u2026\nThe post Bill Ackman predicts year-end \u2018bull run\u2019 for stoc\nSource : Macdailynews.com (2026-11-30)\n----------------------------------------\n\n[Article 2]\nTitle  : What Are Apple Investors Betting On?\nSummary: Today's big story: Could Nvidia Stock Fall 50%? Follow The Cash\nApple (AAPL) stock trades at 36.0 times its earnings over the last twelve months, counted as normalized net income plus stock-based pay \nSource : Biztoc.com (2026-11-17)\n----------------------------------------\n\n[Article 3]\nTitle  : What Could Still Send Apple Stock Higher?\nSummary: For questions about this article or underlying research, email help@trefis.com.\nApple (AAPL) just finished its best fiscal year yet. On its November 2, 2026 earnings call, management said revenue reac\nSource : Biztoc.com (2026-11-13)\n----------------------------------------\n\n[Article 4]\nTitle  : US stock market stages massive rally today, adds $1.5 trillion: 5 reasons why Dow Jones, S&P 500 and Nasdaq surge as AMD and Tesla jump while Nvidia sinks\nSummary: US stock market rally today: Wall Street added $1.5 trillion in market value on Monday as technology and semiconductor stocks recovered from last week's sell-off. The Dow Jones jumped more than 1,000 \nSource : The Times of India (2026-11-09)\n----------------------------------------\n\n[Article 5]\nTitle  : Apple was one of Warren Buffett's best investments. Here's what made it special\nSummary: Warren Buffett's unlikely bet on Apple made the legendary investor a cool $150 billion, making it one of his most memorable moves.\nSource : CNBC (2026-12-03)\n----------------------------------------"
+ }
+}

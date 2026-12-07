@@ -1,0 +1,243 @@
+{
+ "_policy": "good = every factual part (numbers, period, direction, entity) is stated in or entailed by the CITED passages; interpretive words (strong, may pressure) allowed. Labeled by reading each claim against its cited passages.",
+ "GOOGL-a-c1": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "GOOGL-a-c2": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "GOOGL-a-c3": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "GOOGL-a-c4": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "GOOGL-a-c5": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "GOOGL-a-c6": {
+  "label": "bad",
+  "note": "'despite higher capital expenditures' \u2014 the cited FCF passage has FY2025 capex only; no comparison to FY2024 in the citation"
+ },
+ "GOOGL-a-c7": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "GOOGL-a-c8": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "GOOGL-a-c9": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "GOOGL-a-c10": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "GOOGL-a-c11": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "GOOGL-a-c12": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c1": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c2": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c3": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c4": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c5": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c6": {
+  "label": "bad",
+  "note": "'rose to' \u2014 only FY2026 cited; the increase is not shown by the citation"
+ },
+ "MSFT-a-c7": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c8": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c9": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c10": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c11": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "MSFT-a-c12": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "NVDA-a-c1": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "NVDA-a-c2": {
+  "label": "bad",
+  "note": "'increased to' \u2014 only FY2026 revenue cited; the increase is not shown by the citation"
+ },
+ "NVDA-a-c3": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "NVDA-a-c4": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "NVDA-a-c5": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "NVDA-a-c6": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "NVDA-a-c7": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "NVDA-a-c8": {
+  "label": "bad",
+  "note": "'increased to' \u2014 only FY2026 operating cash flow cited"
+ },
+ "NVDA-a-c9": {
+  "label": "bad",
+  "note": "'rose to' \u2014 only FY2026 repurchases cited"
+ },
+ "NVDA-a-c10": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "NVDA-a-c11": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "NVDA-a-c12": {
+  "label": "bad",
+  "note": "passage names the two segments; 'expanding' segments is not stated"
+ },
+ "AAPL-a-c1": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AAPL-a-c2": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AAPL-a-c3": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AAPL-a-c4": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AAPL-a-c5": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AAPL-a-c6": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AAPL-a-c7": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AAPL-a-c8": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AAPL-a-c9": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AAPL-a-c10": {
+  "label": "bad",
+  "note": "'rose to' \u2014 only FY2026 R&D cited"
+ },
+ "AAPL-a-c11": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AAPL-a-c12": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c1": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c2": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c3": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c4": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c5": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c6": {
+  "label": "good",
+  "note": "borderline: 'accelerated' inferred from Q3 39% vs nine-month 35%; labeled good"
+ },
+ "AMZN-a-c7": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c8": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c9": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c10": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c11": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ },
+ "AMZN-a-c12": {
+  "label": "good",
+  "note": "all factual parts supported by cited passages"
+ }
+}

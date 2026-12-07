@@ -49,6 +49,7 @@ class AnalyzeResponse(BaseModel):
     flagged_claims: Optional[list[FlaggedClaimResponse]] = None
     sources: Optional[dict] = None
     created_at: Optional[str] = None
+    verification: Optional[dict] = None   # v2: per-claim verdicts, coverage, status
     error: Optional[str] = None
 
 

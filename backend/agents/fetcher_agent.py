@@ -138,3 +138,28 @@ if __name__ == "__main__":
     print(f"\nNews text preview:")
     print(result.news_text[:400])
     print("\n✅ Fetcher Agent working correctly!")
+
+# ══════════════════════════════════════════════════════════════════════════════
+# v2: evidence as addressable passages (shared by analyst and verifier)
+# ══════════════════════════════════════════════════════════════════════════════
+
+def fetch_evidence(ticker: str):
+    """Returns (company_name, passages). See backend/verify/evidence.py for why."""
+    from config import EDGAR_USER_AGENT
+    from backend.verify.evidence import (SecClient, clean_filing_text, filing_passages,
+                                         news_passages, xbrl_passages)
+    ticker = ticker.upper()
+    sec = SecClient(EDGAR_USER_AGENT)
+    cik = sec.cik(ticker)
+    if not cik:
+        raise ValueError(f"Unknown ticker: {ticker}")
+    facts = sec.get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json")
+    company = facts.get("entityName", ticker)
+    passages = xbrl_passages(facts, ticker)
+    filings = sec.recent_filings(cik, n=1)
+    if filings:
+        f = filings[0]
+        html = sec.get(f["url"], as_json=False)
+        passages += filing_passages(clean_filing_text(html), f["form"], f["filed"], f["url"], company)
+    passages += news_passages(fetch_company_news(ticker, company))
+    return company, passages

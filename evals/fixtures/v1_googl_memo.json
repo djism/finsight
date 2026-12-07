@@ -1,0 +1,27 @@
+{
+ "source": "Transcribed verbatim from assets/demo_memo.png (FinSight v1 run, 2026-03-22, memo 2e7a46d6) and the critic flags listed in the v1 README.",
+ "ticker": "GOOGL",
+ "recommendation": "HOLD",
+ "v1_confidence": 0.80,
+ "summary": "Alphabet Inc. reported $402,836,000,000 in revenue for the period ending 2025-12-31, with a net income of $132,170,000,000 and an EPS of $10.91, the company's stock has pulled back almost 12% from its high but is stabilizing near the key $300 support level, while analyst and institutional sentiment remains bullish",
+ "bull": ["Mizuho Securities analyst Lloyd Walmsley reiterated Outperform on Alphabet with a $410 target price", "Alphabet stock has outpaced the Nasdaq over the past year", "analysts remain highly bullish about its prospects"],
+ "bear": ["It might still be a bit soon to buy the dip in GOOG stock even as it falls to near $300", "the stock has pulled back almost 12% from its high", "Oracle stock is heading into a key earnings event which may impact the overall market"],
+ "v1_flags": [
+  {"claim": "Gross Margin=N/A", "reason": "not found in source data", "severity": "LOW", "maps_to": null},
+  {"claim": "analyst and institutional sentiment remains bullish", "reason": "while some articles support this, not comprehensively supported", "severity": "MEDIUM", "maps_to": "L6"},
+  {"claim": "the stock has pulled back almost 12% from its high", "reason": "no historical stock price data provided to verify this claim", "severity": "MEDIUM", "maps_to": "L4"}
+ ],
+ "claims": [
+  {"id": "L1", "section": "summary", "text": "Alphabet Inc. reported $402,836,000,000 in revenue for the period ending 2025-12-31."},
+  {"id": "L2", "section": "summary", "text": "Alphabet reported net income of $132,170,000,000 for the period ending 2025-12-31."},
+  {"id": "L3", "section": "summary", "text": "Alphabet reported an EPS of $10.91 for the period ending 2025-12-31."},
+  {"id": "L4", "section": "summary", "text": "The company's stock has pulled back almost 12% from its high."},
+  {"id": "L5", "section": "summary", "text": "The stock is stabilizing near the key $300 support level."},
+  {"id": "L6", "section": "summary", "text": "Analyst and institutional sentiment remains bullish."},
+  {"id": "L7", "section": "bull", "text": "Mizuho Securities analyst Lloyd Walmsley reiterated Outperform on Alphabet with a $410 target price."},
+  {"id": "L8", "section": "bull", "text": "Alphabet stock has outpaced the Nasdaq over the past year."},
+  {"id": "L9", "section": "bull", "text": "Analysts remain highly bullish about its prospects."},
+  {"id": "L10", "section": "bear", "text": "It might still be a bit soon to buy the dip in GOOG stock even as it falls to near $300."},
+  {"id": "L11", "section": "bear", "text": "Oracle stock is heading into a key earnings event which may impact the overall market."}
+ ]
+}

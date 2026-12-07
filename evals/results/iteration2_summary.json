@@ -1,0 +1,9 @@
+{
+ "v2_full": {
+  "catch_rate": 1.0,
+  "false_alarm_rate": 0.191,
+  "precision": 0.8,
+  "model": "openai/gpt-oss-20b",
+  "source": "eval_run5 log: judge prompt r2 + cross-passage quote matching, before stitched-sentence/unicode-dash fix"
+ }
+}

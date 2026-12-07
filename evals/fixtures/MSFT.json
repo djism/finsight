@@ -1,0 +1,442 @@
+{
+ "ticker": "MSFT",
+ "company": "MICROSOFT CORP",
+ "cik": "0000789019",
+ "snapshot_at": "2026-12-07T02:00:56+00:00",
+ "filing": {
+  "form": "10-Q",
+  "filed": "2026-10-28",
+  "accession": "0001193125-26-436133",
+  "doc": "msft-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+ },
+ "passages": [
+  {
+   "id": "xbrl:Revenue:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Revenue \u00b7 FY2025",
+   "text": "MICROSOFT CORP Revenue for fiscal year 2025 (period 2024-07-01 to 2025-06-30), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, reported in Form 10-K filed 2026-07-29: $281,724,000,000 ($281.7 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:Revenue:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Revenue \u00b7 FY2026",
+   "text": "MICROSOFT CORP Revenue for fiscal year 2026 (period 2025-07-01 to 2026-06-30), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, reported in Form 10-K filed 2026-07-29: $331,839,000,000 ($331.8 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CostOfRevenue:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Cost of revenue \u00b7 FY2025",
+   "text": "MICROSOFT CORP Cost of revenue for fiscal year 2025 (period 2024-07-01 to 2025-06-30), us-gaap:CostOfGoodsAndServicesSold, reported in Form 10-K filed 2026-07-29: $87,831,000,000 ($87.8 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CostOfRevenue:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Cost of revenue \u00b7 FY2026",
+   "text": "MICROSOFT CORP Cost of revenue for fiscal year 2026 (period 2025-07-01 to 2026-06-30), us-gaap:CostOfGoodsAndServicesSold, reported in Form 10-K filed 2026-07-29: $106,374,000,000 ($106.4 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingIncome:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating income \u00b7 FY2025",
+   "text": "MICROSOFT CORP Operating income for fiscal year 2025 (period 2024-07-01 to 2025-06-30), us-gaap:OperatingIncomeLoss, reported in Form 10-K filed 2026-07-29: $128,528,000,000 ($128.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingIncome:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating income \u00b7 FY2026",
+   "text": "MICROSOFT CORP Operating income for fiscal year 2026 (period 2025-07-01 to 2026-06-30), us-gaap:OperatingIncomeLoss, reported in Form 10-K filed 2026-07-29: $155,237,000,000 ($155.2 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:NetIncome:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Net income \u00b7 FY2025",
+   "text": "MICROSOFT CORP Net income for fiscal year 2025 (period 2024-07-01 to 2025-06-30), us-gaap:NetIncomeLoss, reported in Form 10-K filed 2026-07-29: $101,832,000,000 ($101.8 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:NetIncome:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Net income \u00b7 FY2026",
+   "text": "MICROSOFT CORP Net income for fiscal year 2026 (period 2025-07-01 to 2026-06-30), us-gaap:NetIncomeLoss, reported in Form 10-K filed 2026-07-29: $133,749,000,000 ($133.7 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:DilutedEps:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Diluted EPS \u00b7 FY2025",
+   "text": "MICROSOFT CORP Diluted EPS for fiscal year 2025 (period 2024-07-01 to 2025-06-30), us-gaap:EarningsPerShareDiluted, reported in Form 10-K filed 2026-07-29: $13.64 per diluted share.",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:DilutedEps:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Diluted EPS \u00b7 FY2026",
+   "text": "MICROSOFT CORP Diluted EPS for fiscal year 2026 (period 2025-07-01 to 2026-06-30), us-gaap:EarningsPerShareDiluted, reported in Form 10-K filed 2026-07-29: $17.95 per diluted share.",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ResearchAndDevelopmentExpense:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Research and development expense \u00b7 FY2025",
+   "text": "MICROSOFT CORP Research and development expense for fiscal year 2025 (period 2024-07-01 to 2025-06-30), us-gaap:ResearchAndDevelopmentExpense, reported in Form 10-K filed 2026-07-29: $32,488,000,000 ($32.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ResearchAndDevelopmentExpense:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Research and development expense \u00b7 FY2026",
+   "text": "MICROSOFT CORP Research and development expense for fiscal year 2026 (period 2025-07-01 to 2026-06-30), us-gaap:ResearchAndDevelopmentExpense, reported in Form 10-K filed 2026-07-29: $35,562,000,000 ($35.6 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingCashFlow:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating cash flow \u00b7 FY2025",
+   "text": "MICROSOFT CORP Operating cash flow for fiscal year 2025 (period 2024-07-01 to 2025-06-30), us-gaap:NetCashProvidedByUsedInOperatingActivities, reported in Form 10-K filed 2026-07-29: $136,162,000,000 ($136.2 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingCashFlow:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating cash flow \u00b7 FY2026",
+   "text": "MICROSOFT CORP Operating cash flow for fiscal year 2026 (period 2025-07-01 to 2026-06-30), us-gaap:NetCashProvidedByUsedInOperatingActivities, reported in Form 10-K filed 2026-07-29: $182,935,000,000 ($182.9 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CapitalExpenditures:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Capital expenditures \u00b7 FY2025",
+   "text": "MICROSOFT CORP Capital expenditures for fiscal year 2025 (period 2024-07-01 to 2025-06-30), us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, reported in Form 10-K filed 2026-07-29: $64,551,000,000 ($64.6 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CapitalExpenditures:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Capital expenditures \u00b7 FY2026",
+   "text": "MICROSOFT CORP Capital expenditures for fiscal year 2026 (period 2025-07-01 to 2026-06-30), us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, reported in Form 10-K filed 2026-07-29: $115,948,000,000 ($115.9 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ShareRepurchases:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Share repurchases \u00b7 FY2025",
+   "text": "MICROSOFT CORP Share repurchases for fiscal year 2025 (period 2024-07-01 to 2025-06-30), us-gaap:PaymentsForRepurchaseOfCommonStock, reported in Form 10-K filed 2026-07-29: $18,420,000,000 ($18.4 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ShareRepurchases:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Share repurchases \u00b7 FY2026",
+   "text": "MICROSOFT CORP Share repurchases for fiscal year 2026 (period 2025-07-01 to 2026-06-30), us-gaap:PaymentsForRepurchaseOfCommonStock, reported in Form 10-K filed 2026-07-29: $22,271,000,000 ($22.3 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "derived:RevenueGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Revenue growth FY2026 vs FY2025",
+   "text": "MICROSOFT CORP revenue changed +17.8% year over year in fiscal year 2026 (FY2026 $331.8 billion vs FY2025 $281.7 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:Revenue:FY2026",
+    "xbrl:Revenue:FY2025"
+   ]
+  },
+  {
+   "id": "derived:NetIncomeGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Net income growth FY2026 vs FY2025",
+   "text": "MICROSOFT CORP net income changed +31.3% year over year in fiscal year 2026 (FY2026 $133.7 billion vs FY2025 $101.8 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:NetIncome:FY2026",
+    "xbrl:NetIncome:FY2025"
+   ]
+  },
+  {
+   "id": "derived:OperatingIncomeGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Operating income growth FY2026 vs FY2025",
+   "text": "MICROSOFT CORP operating income changed +20.8% year over year in fiscal year 2026 (FY2026 $155.2 billion vs FY2025 $128.5 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingIncome:FY2026",
+    "xbrl:OperatingIncome:FY2025"
+   ]
+  },
+  {
+   "id": "derived:CapitalExpendituresGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Capital expenditures growth FY2026 vs FY2025",
+   "text": "MICROSOFT CORP capital expenditures changed +79.6% year over year in fiscal year 2026 (FY2026 $115.9 billion vs FY2025 $64.6 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:CapitalExpenditures:FY2026",
+    "xbrl:CapitalExpenditures:FY2025"
+   ]
+  },
+  {
+   "id": "derived:DilutedEpsGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Diluted EPS growth FY2026 vs FY2025",
+   "text": "MICROSOFT CORP diluted eps changed +31.6% year over year in fiscal year 2026 (FY2026 $17.95 vs FY2025 $13.64).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:DilutedEps:FY2026",
+    "xbrl:DilutedEps:FY2025"
+   ]
+  },
+  {
+   "id": "derived:OperatingMargin:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 operating margin FY2026",
+   "text": "MICROSOFT CORP operating margin in fiscal year 2026 was 46.8% ($155.2 billion / $331.8 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingIncome:FY2026",
+    "xbrl:Revenue:FY2026"
+   ]
+  },
+  {
+   "id": "derived:NetMargin:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 net margin FY2026",
+   "text": "MICROSOFT CORP net margin in fiscal year 2026 was 40.3% ($133.7 billion / $331.8 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:NetIncome:FY2026",
+    "xbrl:Revenue:FY2026"
+   ]
+  },
+  {
+   "id": "derived:RDRatio:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 R&D as a share of revenue FY2026",
+   "text": "MICROSOFT CORP R&D as a share of revenue in fiscal year 2026 was 10.7% ($35.6 billion / $331.8 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:ResearchAndDevelopmentExpense:FY2026",
+    "xbrl:Revenue:FY2026"
+   ]
+  },
+  {
+   "id": "derived:FreeCashFlow:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 free cash flow FY2026",
+   "text": "MICROSOFT CORP free cash flow in fiscal year 2026 (operating cash flow minus capital expenditures) was $67.0 billion ($182.9 billion - $115.9 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingCashFlow:FY2026",
+    "xbrl:CapitalExpenditures:FY2026"
+   ]
+  },
+  {
+   "id": "mdna:1",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 1",
+   "text": "OVERVIEW Microsoft is a technology company committed to making digital technology and artificial intelligence (\u201cAI\u201d) available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more. We create platforms and applications, powered by AI, that deliver innovative solutions that meet the evolving needs of our customers. We generate revenue by offering a wide range of cloud-based solutions, content, and other services to people and businesses; licensing and supporting an array of software products; delivering relevant online advertising to a global audience; and designing and selling devices.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:2",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 2",
+   "text": "Our most significant expenses are related to compensating employees; supporting and investing in our cloud-based services, including datacenter operations; designing, manufacturing, marketing, and selling our other products and services; and income taxes.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:3",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 3",
+   "text": "Highlights from the first quarter of fiscal year 2027 compared with the first quarter of fiscal year 2026 included: \u2022 Commercial remaining performance obligation increased 73% to $677 billion. \u2022 Microsoft Cloud revenue increased 30% to $63.9 billion. \u2022 Azure revenue increased 48%. \u2022 Microsoft 365 commercial cloud revenue increased 17%. \u2022 Microsoft 365 consumer cloud revenue increased 17%. \u2022 Industry solutions cloud revenue increased 10%. \u2022 Search and advertising revenue excluding traffic acquisition costs increased 12%. \u2022 XBOX content and services revenue decreased 2%. \u2022 Windows OEM and devices revenue decreased 22%. 28 PART I Item 2 Industry Trends and Opportunities Our industry is dynamic and highly competitive, with frequent changes in both technologies and business models.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:4",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 4",
+   "text": "Each industry shift is an opportunity to conceive new products, new technologies, or new ideas that can further transform the industry and our business. At Microsoft, we push the boundaries of what is possible through a broad range of research and development activities that seek to identify and address the changing demands of customers and users, industry trends, and competitive forces. We have a long-term strategic partnership with OpenAI which was originally established in 2019. We continue to build on our shared vision to advance AI responsibly and make its benefits broadly accessible. Microsoft is a major investor in OpenAI and will continue to receive revenue-sharing payments. We hold rights to OpenAI\u2019s intellectual property, including models and infrastructure, for integration into our products.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:5",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 5",
+   "text": "Economic Conditions, Challenges, and Risks The markets for software, devices, and cloud-based services are dynamic and highly competitive. Our competitors are developing new software and devices, while also deploying competing cloud-based services for consumers and businesses. The devices and form factors customers prefer evolve rapidly, influencing how users access services in the cloud and, in some cases, the user\u2019s choice of which suite of cloud-based services to use. Aggregate demand for our software, services, and devices is also correlated to global macroeconomic and geopolitical factors, which remain dynamic. We must continue to evolve and adapt over an extended time in pace with this changing environment. The investments we are making in cloud and datacenter infrastructure and devices will continue to increase our operating costs and may decrease our operating margins.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:6",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 6",
+   "text": "We continue to identify and evaluate opportunities to expand our datacenter locations and increase our server capacity to meet the evolving needs of our customers, particularly given the growing demand for AI services. Our datacenters depend on the availability of permitted and buildable land, predictable energy, networking supplies, and servers, including graphics processing units and other components. Our devices are primarily manufactured by third-party contract manufacturers. For the majority of our products, we have the ability to use other manufacturers if a current vendor becomes unavailable or unable to meet our requirements. However, some of our products contain certain components for which there are very few qualified suppliers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:7",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 7",
+   "text": "Extended or unforeseen disruptions, or limited availability of components from these suppliers could impact our ability to operate our datacenters and manufacture devices on time to meet consumer demand. Our success is highly dependent on our ability to attract and retain qualified employees. We hire a mix of university and industry talent worldwide. We compete for talented individuals globally by offering an exceptional working environment, broad customer reach, scale in resources, the ability to grow one\u2019s career across many different products and businesses, and competitive compensation and benefits. Our international operations provide a significant portion of our total revenue and expenses. Many of these revenue and expenses are denominated in currencies other than the U.S. dollar. As a result, changes in foreign exchange rates may significantly affect revenue and expenses.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:8",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 8",
+   "text": "Fluctuations in the U.S. dollar relative to certain foreign currencies did not have a material impact on reported revenue and expenses from our international operations in the first quarter of fiscal year 2027. Further, global, regional, and local economic developments and changes in global trade policies such as restrictions on international trade, including tariffs and other controls on imports or exports, could result in increased supply chain challenges, cost volatility, and consumer and economic uncertainty which may adversely affect our results of operations. Refer to Risk Factors (Part II, Item 1A of this Form 10-Q) for a discussion of these factors and other risks. Seasonality Our revenue fluctuates quarterly and is generally higher in the fourth quarter of our fiscal year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:9",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 9",
+   "text": "Fourth quarter revenue is driven by a higher volume of multi-year contracts executed during the period. 29 PART I Item 2 Reportable Segments We report our financial performance based on the following two segments: Agents and Infra, and Devices and Consumer. The segment amounts included in MD&A are presented on a basis consistent with our internal management reporting. In September 2026, we announced changes in our segment reporting structure. These changes align our segments with how we currently manage our business, creating the Agents and Infra segment that brings together our applications and agents, our multi-model system, and Azure infrastructure, and the Devices and Consumer segment that comprises our key consumer offerings.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:10",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 10",
+   "text": "Beginning in fiscal year 2027, the information that our chief operating decision maker is regularly provided and reviews for purposes of allocating resources and assessing performance reflects these segment changes. Prior period segment information has been recast to conform to the way we internally manage and monitor our business during fiscal year 2027. Additional information on our reportable segments is contained in Note 16 \u2013 Segment Information and Geographic Data of the Notes to Financial Statements (Part I, Item 1 of this Form 10-Q). Metrics We use metrics in assessing the performance of our business and to make informed decisions regarding the allocation of resources. We disclose metrics to enable investors to evaluate progress against our ambitions, provide transparency into performance trends, and reflect the continued evolution of our products and services.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:11",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 11",
+   "text": "Financial metrics are calculated based on financial results prepared in accordance with accounting principles generally accepted in the United States of America (\u201cGAAP\u201d), and growth comparisons relate to the corresponding period of last fiscal year. In the first quarter of fiscal year 2027, we made updates to our metrics in connection with the segment changes described above. These changes align our metrics with how we manage and monitor certain businesses. The changes include updating the Azure, Microsoft 365 commercial cloud, and the Search and advertising revenue growth metrics for the movement of certain components, as well as the creation of the Industry solutions cloud revenue growth metric, which combines revenue from Dynamics 365 together with revenue from LinkedIn Talent Solutions, LinkedIn Sales Solutions, and Healthcare and Life Sciences cloud.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:12",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-28 \u00b7 MD&A \u00b7 part 12",
+   "text": "Other changes include updating the Microsoft 365 commercial seat growth metric to include paid GitHub seats. 30 PART I Item 2 Agents and Infra Metrics related to our Agents and Infra segment assess the performance of our core businesses within this segment. The metrics primarily reflect growth across our commercial and cloud services. Commercial remaining performance obligation Commercial portion of revenue (comprising Azure, Microsoft 365 commercial cloud, Server products, Microsoft 365 commercial products, Industry solutions, and Frontier and support services) allocated to remaining performance obligations, which includes unearned revenue and amounts th",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:1",
+   "source": "news",
+   "title": "24/7 Wall St. \u00b7 2026-11-08",
+   "text": "OpenAI Raises $11B at a $1.25T Valuation OpenAI got its money, but not on the terms it wanted, and the gap between its growth story and investor appetite is landing on two giants. One faces a bookkeeping hit, the other a deeper dependency on the funding flow.",
+   "url": "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:2",
+   "source": "news",
+   "title": "Biztoc.com \u00b7 2026-11-16",
+   "text": "Has Microsoft Stock Become A Different Bet? For questions about this article or underlying research, email help@trefis.com.\nMicrosoft (MSFT) stock trades at 27.3 times earnings, against 21.9 for the S&P 500. At that price you want to know exactly what you own, and the company's priorities have moved. D\u2026",
+   "url": "https://biztoc.com/x/f31aa3b4f9e00893",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:3",
+   "source": "news",
+   "title": "Dailymail.com \u00b7 2026-11-23",
+   "text": "Stock market bloodbath sparks panic... but Wall Street gurus reveal golden 'opportunity' for investors - and the subtle signal that everyone's missed Over the last month, growing doubts about the sustainability of the tech-driven AI rally have crept in and pushed the S&P 500 back towards correction territory.",
+   "url": "https://www.dailymail.com/yourmoney/article-16310061/wall-street-ai-stock-market-opportunity-investing.html",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:4",
+   "source": "news",
+   "title": "Motley Fool Australia \u00b7 2026-11-13",
+   "text": "Stop what you're doing and buy these ASX ETFs These funds are demanding your attention for good reasons.\nThe post Stop what you're doing and buy these ASX ETFs appeared first on The Motley Fool Australia.",
+   "url": "https://www.fool.com.au/2026/11/14/stop-what-youre-doing-and-buy-these-asx-etfs/",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:5",
+   "source": "news",
+   "title": "Hft.md \u00b7 2026-11-24",
+   "text": "Every free TradingView alternative on the internet (127) \u00b7 hft.md 127 free alternatives to TradingView: charting sites, screeners, broker platforms, open-source chart libraries, Pine Script alternatives, backtesters, Claude plug-ins (MCP) and AI tools. Exact free terms, what each replaces, how to set it up.",
+   "url": "https://hft.md/tradingview/",
+   "scale_hint": 1.0,
+   "derived_from": []
+  }
+ ],
+ "v1": {
+  "filings_text": "=== STRUCTURED FINANCIAL DATA (SEC XBRL) ===\nCompany: MICROSOFT CORP (MSFT)\nCIK: 0000789019\nRevenue: $331,839,000,000 (period ending 2026-06-30)\nNet Income: $133,749,000,000\nEPS: $18.00\n\n=== 10-Q (2026-10-28) ===\n10-Q 0000789019 Q1 --06-30 false 2027 http://fasb.org/us-gaap/2026#DerivativeAssets http://fasb.org/us-gaap/2026#DerivativeAssets http://fasb.org/us-gaap/2026#DerivativeLiabilities http://fasb.org/us-gaap/2026#DerivativeLiabilities http://fasb.org/us-gaap/2026#ShortTermInvestments http://fasb.org/us-gaap/2026#ShortTermInvestments http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#LongTermInvestments http://fasb.org/us-gaap/2026#LongTermInvestments http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherAssetsNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent 2014 2015 2016 2017 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2021 2022 2023 2024 2025 http://fasb.org/srt/2026#ChiefExecutiveOfficerMember 0000789019 msft:IssuanceOfLongTermDebtTwoMember 2026-09-30 0000789019 us-gaap:RetainedEarningsMember 2025-06-30 0000789019 msft:MicrosoftThreeSixFiveCloudMember 2025-07-01 2025-09-30 0000789019 us-gaap:ServiceOtherMember 2025-07-01 2025-09-30 0000789019 us-gaap:EquityContractMember us-gaap:NonoperatingIncomeExpense 2025-07-01 2025-09-30 0000789019 msft:IssuanceOfLongTermDebtElevenMember 2026-07-01 2026-09-30 0000789019 us-gaap:NondesignatedMember us-gaap:ForeignExchangeContractMember us-gaap:ShortMember 2026-06-30 0000789019 us-gaap:AccumulatedGainLossNetCashFlowHedgeParentMember 2026-06-30 0000789019 msft:IssuanceOfLongTermDebtOneMember 2026-07-01 2026-09-30 0000789019 msft:IssuanceOfLongTermDebtTenMember srt:MinimumMember 2026-07-01 2026-09-30 0000789019 us-gaap:DesignatedAsHedgingInstrumentMember us-gaap:LongMember us-gaap:ForeignExchangeContractMember 2026-06-30 0000789019 msft:IssuanceOfLongTermDebtSevenMember 2026-06-30 0000789019 srt:MinimumMember msft:IssuanceOfLongTermDebtThirteenMember 2026-07-01 2026-09-30 0000789019 msft:IssuanceOfLongTermDebtNineMember 2026-09-30 0000789019 msft:ShareRepurchaseProgramTwentyTwentyFourMember 2025-07-01 2025-09-30 0000789019 msft:OtherMeasurementMember us-gaap:EquitySecuritiesMember 2026-09-30 0000789019 msft:IssuanceOfLongTermDebtNineMember 2026-06-30 0000789019 us-gaap:DerivativeMember 2026-09-30 0000789019 us-gaap:OtherLiabilitiesCurrent 2026-06-30 0000789019 us-gaap:FairValueInputsLevel3Member us-gaap:DebtSecuritiesMember us-gaap:USStatesAndPoliticalSubdivisionsMember 2026-09-30 0000789019 us-gaap:ProductMember 2025-07-01 2025-09-30 0000789019 us-gaap:RetainedEarningsMember 2026-06-30 0000789019 us-gaap:CorporateDebtSecuritiesMember 2026-06-30 0000789019 country:US 2026-07-01 2026-09-30 0000789019 msft:IssuanceOfLongTermDebtThirteenMember srt:MaximumMember 2026-07-01 2026-09-30 0000789019 srt:MinimumMember msft:IssuanceOfLongTermDebtElevenMember 2026-07-01 2026-09-30 0000789019 us-gaap:CorporateDebtSecuritiesMember 2026-09-3\n\n=== 10-K (2026-07-29) ===\n10-K FY false 0000789019 P2Y P5Y P3Y P1Y http://fasb.org/us-gaap/2025#DerivativeAssets http://fasb.org/us-gaap/2025#DerivativeAssets http://fasb.org/us-gaap/2025#DerivativeLiabilities http://fasb.org/us-gaap/2025#DerivativeLiabilities http://fasb.org/us-gaap/2025#ShortTermInvestments http://fasb.org/us-gaap/2025#ShortTermInvestments http://fasb.org/us-gaap/2025#OtherAssetsCurrent http://fasb.org/us-gaap/2025#OtherAssetsCurrent http://fasb.org/us-gaap/2025#LongTermInvestments http://fasb.org/us-gaap/2025#LongTermInvestments http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherAssetsNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesCurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrent 2014 2015 2016 2017 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2021 2022 2023 2024 2025 http://fasb.org/srt/2025#ChiefExecutiveOfficerMember 268 0000789019 srt:MaximumMember 2026-06-30 0000789019 us-gaap:FairValueInputsLevel2Member 2025-06-30 0000789019 us-gaap:DebtSecuritiesMember us-gaap:FairValueInputsLevel2Member us-gaap:AssetBackedSecuritiesMember 2026-06-30 0000789019 us-gaap:ForeignGovernmentDebtSecuritiesMember 2025-06-30 0000789019 msft:OperatingLeaseLiabilitiesMember 2025-06-30 0000789019 us-gaap:AccumulatedGainLossNetCashFlowHedgeParentMember 2025-06-30 0000789019 msft:AmyEHoodMember 2026-06-30 0000789019 us-gaap:AccumulatedNetUnrealizedInvestmentGainLossMember 2026-06-30 0000789019 us-gaap:PerformanceSharesMember 2025-07-01 2026-06-30 0000789019 srt:MaximumMember msft:IssuanceOfLongTermDebtSevenMember 2026-06-30 0000789019 msft:OtherMeasurementMember us-gaap:EquitySecuritiesMember 2025-06-30 0000789019 msft:MorePersonalComputingMember 2024-06-30 0000789019 us-gaap:DesignatedAsHedgingInstrumentMember us-gaap:ForeignExchangeContractMember 2026-06-30 0000789019 msft:IssuanceOfLongTermDebtNineMember srt:MaximumMember 2025-07-01 2026-06-30 0000789019 us-gaap:EquityContractMember us-gaap:NonoperatingIncomeExpenseMember 2025-07-01 2026-06-30 0000789019 srt:MinimumMember us-gaap:BuildingAndBuildingImprovementsMember 2026-06-30 0000789019 msft:ActivisionBlizzardIncMember 2023-10-13 0000789019 us-gaap:NonoperatingIncomeExpenseMember us-gaap:AccumulatedGainLossNetCashFlowHedgeParentMember 2024-07-01 2025-06-30 0000789019 us-gaap:FairValueInputsLevel3Member us-gaap:DebtSecuritiesMember us-gaap:USStatesAndPoliticalSubdivisionsMember 2026-06-30 0000789019 msft:IssuanceOfLongTermDebtSixMember 2026-06-30 0000789019 us-gaap:OtherNoncurrentAssetsMember 2025-06-30 0000789019 us-gaap:NonoperatingIncomeExpenseMember us-gaap:InterestRateContractMember us-gaap:FairValueHedgingMember 2023-07-01 2024-06-30 0000789019 msft:IssuanceOfLongTermDebtElevenMember 2025-06-30 0000789019 msft:IssuanceOfLongTermDebtFiveMember srt:MinimumMember 2026-06-30 0000789019 us-gaap:NonoperatingIncomeExpenseMember us-gaap:ForeignExchangeCon",
+  "news_text": "RECENT NEWS FOR MSFT:\n========================================\n\n[Article 1]\nTitle  : OpenAI Raises $11B at a $1.25T Valuation\nSummary: OpenAI got its money, but not on the terms it wanted, and the gap between its growth story and investor appetite is landing on two giants. One faces a bookkeeping hit, the other a deeper dependency on\nSource : 24/7 Wall St. (2026-11-08)\n----------------------------------------\n\n[Article 2]\nTitle  : Has Microsoft Stock Become A Different Bet?\nSummary: For questions about this article or underlying research, email help@trefis.com.\nMicrosoft (MSFT) stock trades at 27.3 times earnings, against 21.9 for the S&P 500. At that price you want to know exact\nSource : Biztoc.com (2026-11-16)\n----------------------------------------\n\n[Article 3]\nTitle  : Stock market bloodbath sparks panic... but Wall Street gurus reveal golden 'opportunity' for investors - and the subtle signal that everyone's missed\nSummary: Over the last month, growing doubts about the sustainability of the tech-driven AI rally have crept in and pushed the S&P 500 back towards correction territory.\nSource : Dailymail.com (2026-11-23)\n----------------------------------------\n\n[Article 4]\nTitle  : Stop what you're doing and buy these ASX ETFs\nSummary: These funds are demanding your attention for good reasons.\nThe post Stop what you're doing and buy these ASX ETFs appeared first on The Motley Fool Australia.\nSource : Motley Fool Australia (2026-11-13)\n----------------------------------------\n\n[Article 5]\nTitle  : Every free TradingView alternative on the internet (127) \u00b7 hft.md\nSummary: 127 free alternatives to TradingView: charting sites, screeners, broker platforms, open-source chart libraries, Pine Script alternatives, backtesters, Claude plug-ins (MCP) and AI tools. Exact free te\nSource : Hft.md (2026-11-24)\n----------------------------------------"
+ }
+}

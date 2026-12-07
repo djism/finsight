@@ -110,8 +110,10 @@ def fetch_filing_text(cik: str, accession_number: str,
         )
         resp = requests.get(url, headers=HEADERS, timeout=20)
         if resp.status_code == 200:
-            text = re.sub(r'<[^>]+>', ' ', resp.text)
-            text = re.sub(r'\s+', ' ', text).strip()
+            # v1 bug: a regex tag-strip keeps the hidden <ix:header> XBRL block,
+            # so the first 8,000 chars were metadata, not filing text.
+            from backend.verify.evidence import clean_filing_text
+            text = clean_filing_text(resp.text)
             print(f"   ✅ Filing text fetched ({len(text)} chars)")
             return text[:8000]
         print(f"   ⚠️  Filing URL returned {resp.status_code}: {url}")

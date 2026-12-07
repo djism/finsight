@@ -1,0 +1,418 @@
+{
+ "ticker": "NVDA",
+ "company": "NVIDIA CORP",
+ "cik": "0001045810",
+ "snapshot_at": "2026-12-07T02:00:58+00:00",
+ "filing": {
+  "form": "10-Q",
+  "filed": "2026-08-26",
+  "accession": "0001045810-26-000075",
+  "doc": "nvda-20260726.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+ },
+ "passages": [
+  {
+   "id": "xbrl:Revenue:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Revenue \u00b7 FY2025",
+   "text": "NVIDIA CORP Revenue for fiscal year 2025 (period 2024-01-29 to 2025-01-26), us-gaap:Revenues, reported in Form 10-K filed 2026-02-25: $130,497,000,000 ($130.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:Revenue:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Revenue \u00b7 FY2026",
+   "text": "NVIDIA CORP Revenue for fiscal year 2026 (period 2025-01-27 to 2026-01-25), us-gaap:Revenues, reported in Form 10-K filed 2026-02-25: $215,938,000,000 ($215.9 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CostOfRevenue:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Cost of revenue \u00b7 FY2025",
+   "text": "NVIDIA CORP Cost of revenue for fiscal year 2025 (period 2024-01-29 to 2025-01-26), us-gaap:CostOfRevenue, reported in Form 10-K filed 2026-02-25: $32,639,000,000 ($32.6 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CostOfRevenue:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Cost of revenue \u00b7 FY2026",
+   "text": "NVIDIA CORP Cost of revenue for fiscal year 2026 (period 2025-01-27 to 2026-01-25), us-gaap:CostOfRevenue, reported in Form 10-K filed 2026-02-25: $62,475,000,000 ($62.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingIncome:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating income \u00b7 FY2025",
+   "text": "NVIDIA CORP Operating income for fiscal year 2025 (period 2024-01-29 to 2025-01-26), us-gaap:OperatingIncomeLoss, reported in Form 10-K filed 2026-02-25: $81,453,000,000 ($81.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingIncome:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating income \u00b7 FY2026",
+   "text": "NVIDIA CORP Operating income for fiscal year 2026 (period 2025-01-27 to 2026-01-25), us-gaap:OperatingIncomeLoss, reported in Form 10-K filed 2026-02-25: $130,387,000,000 ($130.4 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:NetIncome:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Net income \u00b7 FY2025",
+   "text": "NVIDIA CORP Net income for fiscal year 2025 (period 2024-01-29 to 2025-01-26), us-gaap:NetIncomeLoss, reported in Form 10-K filed 2026-02-25: $72,880,000,000 ($72.9 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:NetIncome:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Net income \u00b7 FY2026",
+   "text": "NVIDIA CORP Net income for fiscal year 2026 (period 2025-01-27 to 2026-01-25), us-gaap:NetIncomeLoss, reported in Form 10-K filed 2026-02-25: $120,067,000,000 ($120.1 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:DilutedEps:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Diluted EPS \u00b7 FY2025",
+   "text": "NVIDIA CORP Diluted EPS for fiscal year 2025 (period 2024-01-29 to 2025-01-26), us-gaap:EarningsPerShareDiluted, reported in Form 10-K filed 2026-02-25: $2.94 per diluted share.",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:DilutedEps:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Diluted EPS \u00b7 FY2026",
+   "text": "NVIDIA CORP Diluted EPS for fiscal year 2026 (period 2025-01-27 to 2026-01-25), us-gaap:EarningsPerShareDiluted, reported in Form 10-K filed 2026-02-25: $4.90 per diluted share.",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ResearchAndDevelopmentExpense:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Research and development expense \u00b7 FY2025",
+   "text": "NVIDIA CORP Research and development expense for fiscal year 2025 (period 2024-01-29 to 2025-01-26), us-gaap:ResearchAndDevelopmentExpense, reported in Form 10-K filed 2026-02-25: $12,914,000,000 ($12.9 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ResearchAndDevelopmentExpense:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Research and development expense \u00b7 FY2026",
+   "text": "NVIDIA CORP Research and development expense for fiscal year 2026 (period 2025-01-27 to 2026-01-25), us-gaap:ResearchAndDevelopmentExpense, reported in Form 10-K filed 2026-02-25: $18,497,000,000 ($18.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingCashFlow:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating cash flow \u00b7 FY2025",
+   "text": "NVIDIA CORP Operating cash flow for fiscal year 2025 (period 2024-01-29 to 2025-01-26), us-gaap:NetCashProvidedByUsedInOperatingActivities, reported in Form 10-K filed 2026-02-25: $64,089,000,000 ($64.1 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingCashFlow:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating cash flow \u00b7 FY2026",
+   "text": "NVIDIA CORP Operating cash flow for fiscal year 2026 (period 2025-01-27 to 2026-01-25), us-gaap:NetCashProvidedByUsedInOperatingActivities, reported in Form 10-K filed 2026-02-25: $102,718,000,000 ($102.7 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CapitalExpenditures:FY2011",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Capital expenditures \u00b7 FY2011",
+   "text": "NVIDIA CORP Capital expenditures for fiscal year 2011 (period 2010-02-01 to 2011-01-30), us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, reported in Form 10-K filed 2012-03-13: $97,890,000 ($97.9 million).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CapitalExpenditures:FY2012",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Capital expenditures \u00b7 FY2012",
+   "text": "NVIDIA CORP Capital expenditures for fiscal year 2012 (period 2011-01-31 to 2012-01-29), us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, reported in Form 10-K filed 2012-03-13: $138,735,000 ($138.7 million).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ShareRepurchases:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Share repurchases \u00b7 FY2025",
+   "text": "NVIDIA CORP Share repurchases for fiscal year 2025 (period 2024-01-29 to 2025-01-26), us-gaap:PaymentsForRepurchaseOfCommonStock, reported in Form 10-K filed 2026-02-25: $33,706,000,000 ($33.7 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ShareRepurchases:FY2026",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Share repurchases \u00b7 FY2026",
+   "text": "NVIDIA CORP Share repurchases for fiscal year 2026 (period 2025-01-27 to 2026-01-25), us-gaap:PaymentsForRepurchaseOfCommonStock, reported in Form 10-K filed 2026-02-25: $40,086,000,000 ($40.1 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "derived:RevenueGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Revenue growth FY2026 vs FY2025",
+   "text": "NVIDIA CORP revenue changed +65.5% year over year in fiscal year 2026 (FY2026 $215.9 billion vs FY2025 $130.5 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:Revenue:FY2026",
+    "xbrl:Revenue:FY2025"
+   ]
+  },
+  {
+   "id": "derived:NetIncomeGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Net income growth FY2026 vs FY2025",
+   "text": "NVIDIA CORP net income changed +64.7% year over year in fiscal year 2026 (FY2026 $120.1 billion vs FY2025 $72.9 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:NetIncome:FY2026",
+    "xbrl:NetIncome:FY2025"
+   ]
+  },
+  {
+   "id": "derived:OperatingIncomeGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Operating income growth FY2026 vs FY2025",
+   "text": "NVIDIA CORP operating income changed +60.1% year over year in fiscal year 2026 (FY2026 $130.4 billion vs FY2025 $81.5 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingIncome:FY2026",
+    "xbrl:OperatingIncome:FY2025"
+   ]
+  },
+  {
+   "id": "derived:DilutedEpsGrowth:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 Diluted EPS growth FY2026 vs FY2025",
+   "text": "NVIDIA CORP diluted eps changed +66.7% year over year in fiscal year 2026 (FY2026 $4.90 vs FY2025 $2.94).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:DilutedEps:FY2026",
+    "xbrl:DilutedEps:FY2025"
+   ]
+  },
+  {
+   "id": "derived:OperatingMargin:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 operating margin FY2026",
+   "text": "NVIDIA CORP operating margin in fiscal year 2026 was 60.4% ($130.4 billion / $215.9 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingIncome:FY2026",
+    "xbrl:Revenue:FY2026"
+   ]
+  },
+  {
+   "id": "derived:NetMargin:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 net margin FY2026",
+   "text": "NVIDIA CORP net margin in fiscal year 2026 was 55.6% ($120.1 billion / $215.9 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:NetIncome:FY2026",
+    "xbrl:Revenue:FY2026"
+   ]
+  },
+  {
+   "id": "derived:RDRatio:FY2026",
+   "source": "derived",
+   "title": "Computed \u00b7 R&D as a share of revenue FY2026",
+   "text": "NVIDIA CORP R&D as a share of revenue in fiscal year 2026 was 8.6% ($18.5 billion / $215.9 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:ResearchAndDevelopmentExpense:FY2026",
+    "xbrl:Revenue:FY2026"
+   ]
+  },
+  {
+   "id": "mdna:1",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 1",
+   "text": "Overview Our Company and Our Businesses NVIDIA pioneered accelerated computing to help solve the most challenging computational problems. Since our original focus on PC graphics, we have expanded to several other large and important computationally intensive fields. Fueled by the sustained demand for exceptional 3D graphics and the scale of the gaming market, NVIDIA has leveraged its GPU architecture to create platforms for scientific computing, AI, data science, autonomous vehicles, robotics, and digital twin applications. NVIDIA is now a data center-scale AI infrastructure company reshaping all industries. Our two operating segments are \u201cCompute & Networking\u201d and \u201cGraphics.\u201d Refer to Note 13 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q for additional information.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:2",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 2",
+   "text": "Headquartered in Santa Clara, California, NVIDIA was incorporated in California in April 1993 and reincorporated in Delaware in April 1998. Recent Developments, Future Objectives and Challenges Revenue growth in the second quarter and the first half of fiscal year 2027 was driven by data center products for accelerated computing and AI solutions. Blackwell continued to account for the majority of our system shipments. Our next-generation Data Center architecture, Vera Rubin, began production shipments in the third quarter of fiscal year 2027. We will be shipping both Blackwell and Rubin systems in the future and are currently experiencing certain supply constraints. Demand estimates for our products can be inaccurate and create volatility in our revenue or supply levels.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:3",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 3",
+   "text": "To secure inventory and capacity to meet demand for the next several years, we have entered into significant commitments and may continue to enter into manufacturing and supply agreements for both current and future products, and we continue to expand our supplier base. The scale and size of our production needs and the complexity of producing our data center systems has caused and could in the future cause delays in production, challenges in managing supply and demand, revenue volatility, quality issues, increased inventory provisions, decreases in product yields, higher material 25 costs, and increased warranty costs. We have significantly increased our supply and capacity commitments from $119 billion last quarter to $279 billion as of July 26, 2026 to meet future demand.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:4",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 4",
+   "text": "Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements included in Part 1, Item 1 of this Quarterly Report on Form 10-Q. Customers may postpone purchasing new architectures due to the lack of availability of data center infrastructure to deploy our products, constraints on capital to have sufficient funding to purchase our products, or may adopt new technologies more gradually than anticipated, affecting our revenue timing and supply chain expenses. The availability of land, power, shell, and capital is crucial to support the buildout of a full data center inclusive of NVIDIA AI infrastructure by our customers and partners, and any shortage of these or other necessary resources could impact our future revenue and financial performance.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:5",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 5",
+   "text": "Expanding land, power, shell, and energy needs to meet demand is a complex, multi-year process that involves significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. We believe AI clouds and AI model makers have significant demand for training and inference compute and currently lack the ability to secure long-term infrastructure contracts and investment-grade financing capacity to secure the AI infrastructure necessary to grow. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption and may impact the growth of our revenue.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:6",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 6",
+   "text": "We have undertaken initiatives to address these challenges including securing and providing guarantees of land, power, shell, and capacity of select data center infrastructure that customers require to deploy our products. We expect to focus our data center infrastructure initiatives on exceptional sites and apply the same discipline to these initiatives as we do to our supply-chain management by securing critical inputs when we have visibility into customer demand and when doing so enables long-term productive capacity. We expect our large cloud service provider customers and investment grade enterprises to continue to secure land, power, and shell commitments independently. Our land, power, and shell commitments and guarantees may impact our financial results and are dependent on the performance of our customers and partners.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:7",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 7",
+   "text": "In August 2026, we entered into guarantees with SB Energy Corp. to provide credit support on the land, power, and shell buildout at SB Energy\u2019s PORTS Technology Campus in Pike County, Ohio, covering leases for approximately 4.25 gigawatts of IT load. The campus will exclusively host our compute under 20-year leases to OpenAI, subject to limited exceptions, with our obligation capped at $105 billion in the aggregate, subject to certain conditions including SB Energy, the lessor, satisfying applicable ready-for-service conditions. Each guarantee generally becomes effective upon commencement of the applicable lease, with corresponding guarantee amounts increasing as each of nine data centers is placed in service, which is expected to begin in fiscal year 2029. Our exposure declines as OpenAI fulfills its lease payments.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:8",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 8",
+   "text": "Our guarantees are limited to defined portions of lease and power payments and not the full cost of the site or all of the tenant\u2019s obligations. The guarantees terminate upon certain events, including OpenAI achieving a satisfactory credit rating or after each respective lease term has completed. We also hold an option, exercisable in our sole discretion, to provide additional credit support in phases for approximately 3.8 additional gigawatts as the site scales. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part 1, Item 1 of this Quarterly Report on Form 10-Q. We have made, and may continue to make, investments and commitments in our ecosystem to enhance our growth opportunities, cultivate our ecosystem, and strengthen our competitive position.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:9",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 9",
+   "text": "These include equity investments of $99 billion and equity investment commitments of $25 billion as of July 26, 2026. In the second quarter of fiscal year 2027, we introduced a new business model with certain select AI cloud partners, to enable broader access to our data center infrastructure products to serve AI startups, model builders, enterprises, research organizations, and sovereign customers. We believe these AI cloud partners have strong customer demand and robust sales pipelines but are constrained by the large-scale infrastructure that is required to meet that demand. Through this model, we expect our AI cloud partners will be able to deploy incremental NVIDIA AI infrastructure, enabling them to serve a broader set of customers and address expanding demand for AI compute.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:10",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 10",
+   "text": "Under these agreements, AI clouds procure our data center infrastructure products and we commit to cloud service agreements, which the AI clouds can unilaterally stop providing to us and sell to third-party customers at more advantageous rates. Our commitments, which are typically six years in duration, totaled $36 billion as of July 26, 2026, and decrease as capacity is used by third-party customers or by us for our research and development efforts. If certain criteria are met, we will participate in revenue share generated by the AI clouds from third-party customers, which may contribute to revenue in the future. If market conditions change, it may negatively impact our financial results. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part 1, Item 1 of this Quarterly Report on Form 10-Q.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:11",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 11",
+   "text": "In August 2026, we entered into memorandums of understanding with several large capital providers to establish independent financing platforms designed to mobilize more than $500 billion of third-party capital over time to support the deployment of AI infrastructure. These and other preliminary arrangements may not lead to definitive agreements. These arrangements are designed for our ecosystem partners and customers to build and gain access to AI infrastructure with the corresponding funding structures independently underwritten and provided by the capital providers. At our option, we may provide limited residual-value support for a portion of specific projects, subject to disciplined risk management and project-by-project evaluation. Open-source foundation models are rapidly growing in popularity with developers worldwide.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:12",
+   "source": "filing",
+   "title": "10-Q filed 2026-08-26 \u00b7 MD&A \u00b7 part 12",
+   "text": "We believe the demand for open-source foundation models and applications promotes use of our products wor",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:1",
+   "source": "news",
+   "title": "Yahoo Entertainment \u00b7 2026-11-20",
+   "text": "Stocks continue to sell-off after Anthropic IPO fails to calm AI worries US stocks mostly slouched again on Friday after Anthropic's (ANT) successful initial public offering wasn't enough to subdue broad uncertainty over artificial intelligence safety and financing.The Dow Jones Industrial Average (^DJI) rose 0.5% after the blue-c\u2026",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:2",
+   "source": "news",
+   "title": "Yahoo Entertainment \u00b7 2026-11-23",
+   "text": "Wall Street stages a comeback after 7 straight days of losses Stock futures rebounded in premarket trading on Monday as buyers stepped back in for the holiday-shortened week after a bruising sell-off, and Nvidia (NVDA) stock surged after the company\u2019s board reinstated Jensen Huang as CEO.Futures on the S&P 500 (ES=F) ro\u2026",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-nvidia-reinstates-jensen-huang-141511975.html",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:3",
+   "source": "news",
+   "title": "Yahoo Entertainment \u00b7 2026-11-23",
+   "text": "Stocks surge as Jensen Huang's reinstatement at Nvidia sparks stunning rally Stocks soared on Monday as investors cheered Nvidia's (NVDA) board reinstating Jensen Huang as CEO. It marked a major rebound on Monday as buyers stepped back in for the holiday-shortened week after a bruising sell-off.The S&P 500 (^GSPC) rose 5% following se\u2026",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-surge-after-nvidia-reinstates-jensen-huang-182039397.html",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:4",
+   "source": "news",
+   "title": "Yahoo Entertainment \u00b7 2026-12-04",
+   "text": "Nvidia delays key financial report, citing CEO Jensen Huang's affairs with employees Nvidia (NVDA) on Friday said it's delaying filing its third quarter earnings results with the Securities and Exchange Commission due to CEO Jensen Huang's affairs with Nvidia employees and former executive vice president Ajay Puri's relationship with a former\u2026",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:5",
+   "source": "news",
+   "title": "Yahoo Entertainment \u00b7 2026-11-11",
+   "text": "Embattled Nvidia CEO reportedly involved in a 2nd extramarital affair Nvidia (NVDA) stock tanked in after-hours trading following a report from the New York Times that embattled Nvidia (NVDA) CEO Jensen Huang was allegedly involved in a second extramarital affair. The company's board is reportedly meeting to determine if it wil\u2026",
+   "url": "https://finance.yahoo.com/technology/live/nvidia-live-updates-nvidia-stock-tanks-in-after-hours-after-allegations-of-a-second-affair-surface-222438011.html",
+   "scale_hint": 1.0,
+   "derived_from": []
+  }
+ ],
+ "v1": {
+  "filings_text": "=== STRUCTURED FINANCIAL DATA (SEC XBRL) ===\nCompany: NVIDIA CORP (NVDA)\nCIK: 0001045810\nRevenue: $215,938,000,000 (period ending 2026-01-25)\nNet Income: $120,067,000,000\nEPS: $4.93\n\n=== 10-Q (2026-08-26) ===\nnvda-20260726 0001045810 1/31 2027 Q2 FALSE P3Y P5Y P7Y http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent 372 546 570 xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure utr:GW nvda:segment 0001045810 2026-01-26 2026-07-26 0001045810 2026-08-21 0001045810 2026-04-27 2026-07-26 0001045810 2025-04-28 2025-07-27 0001045810 2025-01-27 2025-07-27 0001045810 2026-07-26 0001045810 2026-01-25 0001045810 us-gaap:CommonStockMember 2026-04-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-04-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-04-26 0001045810 us-gaap:RetainedEarningsMember 2026-04-26 0001045810 2026-04-26 0001045810 us-gaap:RetainedEarningsMember 2026-04-27 2026-07-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-04-27 2026-07-26 0001045810 us-gaap:CommonStockMember 2026-04-27 2026-07-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-04-27 2026-07-26 0001045810 us-gaap:CommonStockMember 2026-07-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-07-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-07-26 0001045810 us-gaap:RetainedEarningsMember 2026-07-26 0001045810 us-gaap:CommonStockMember 2025-04-27 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-04-27 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-04-27 0001045810 us-gaap:RetainedEarningsMember 2025-04-27 0001045810 2025-04-27 0001045810 us-gaap:RetainedEarningsMember 2025-04-28 2025-07-27 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-04-28 2025-07-27 0001045810 us-gaap:CommonStockMember 2025-04-28 2025-07-27 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-04-28 2025-07-27 0001045810 us-gaap:CommonStockMember 2025-07-27 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-07-27 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-07-27 0001045810 us-gaap:RetainedEarningsMember 2025-07-27 0001045810 2025-07-27 0001045810 us-gaap:CommonStockMember 2026-01-25 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-01-25 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-01-25 0001045810 us-gaap:RetainedEarningsMember 2026-01-25 0001045810 us-gaap:RetainedEarningsMember 2026-01-26 2026-07-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-01-26 2026-07-26 0001045810 us-gaap:CommonStockMember 2026-01-26 2026-07-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-01-26 2026-07-26 0001045810 us-gaap:CommonStockMember 2025-01-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-01-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-01-26 0001045810 us-gaap:RetainedEarningsMember 2025-01-26 0001045810 2025-01-26 0001045810 us-gaap:RetainedEarningsMember 2025-01-27 2025-07-27 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-01-27 2025-07-27 0001045810 us-gaap:CommonStockMember 2025-01-27 2025-07-27 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-01-27 2025-07-27 0001\n\n=== 10-Q (2026-05-20) ===\nnvda-20260426 0001045810 1/31 2027 Q1 FALSE http://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent 590 xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure nvda:segment 0001045810 2026-01-26 2026-04-26 0001045810 2026-05-15 0001045810 2025-01-27 2025-04-27 0001045810 2026-04-26 0001045810 2026-01-25 0001045810 us-gaap:CommonStockMember 2026-01-25 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-01-25 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-01-25 0001045810 us-gaap:RetainedEarningsMember 2026-01-25 0001045810 us-gaap:RetainedEarningsMember 2026-01-26 2026-04-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-01-26 2026-04-26 0001045810 us-gaap:CommonStockMember 2026-01-26 2026-04-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-01-26 2026-04-26 0001045810 us-gaap:CommonStockMember 2026-04-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-04-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-04-26 0001045810 us-gaap:RetainedEarningsMember 2026-04-26 0001045810 us-gaap:CommonStockMember 2025-01-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-01-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-01-26 0001045810 us-gaap:RetainedEarningsMember 2025-01-26 0001045810 2025-01-26 0001045810 us-gaap:RetainedEarningsMember 2025-01-27 2025-04-27 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-01-27 2025-04-27 0001045810 us-gaap:CommonStockMember 2025-01-27 2025-04-27 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-01-27 2025-04-27 0001045810 us-gaap:CommonStockMember 2025-04-27 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-04-27 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-04-27 0001045810 us-gaap:RetainedEarningsMember 2025-04-27 0001045810 2025-04-27 0001045810 us-gaap:CostOfSalesMember 2026-01-26 2026-04-26 0001045810 us-gaap:CostOfSalesMember 2025-01-27 2025-04-27 0001045810 us-gaap:ResearchAndDevelopmentExpenseMember 2026-01-26 2026-04-26 0001045810 us-gaap:ResearchAndDevelopmentExpenseMember 2025-01-27 2025-04-27 0001045810 us-gaap:SellingGeneralAndAdministrativeExpensesMember 2026-01-26 2026-04-26 0001045810 us-gaap:SellingGeneralAndAdministrativeExpensesMember 2025-01-27 2025-04-27 0001045810 nvda:RSUsPSUsandMarketbasedPSUsMember 2026-01-25 0001045810 nvda:RSUsPSUsandMarketbasedPSUsMember 2026-01-26 2026-04-26 0001045810 nvda:RSUsPSUsandMarketbasedPSUsMember 2026-04-26 0001045810 us-gaap:EmployeeStockMember 2026-01-26 2026-04-26 0001045810 nvda:IntangibleAssetsArisingFromBusinessCombinationMember 2026-04-26 0001045810 nvda:IntangibleAssetsArisingFromBusinessCombinationMember 2026-01-25 0001045810 nvda:PatentsAndLicensedTechnologyMember 2026-04-26 0001045810 nvda:PatentsAndLicensedTechnologyMember 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-04-26 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:CashEquivalentsMember us-gaap:Fa",
+  "news_text": "RECENT NEWS FOR NVDA:\n========================================\n\n[Article 1]\nTitle  : Stocks continue to sell-off after Anthropic IPO fails to calm AI worries\nSummary: US stocks mostly slouched again on Friday after Anthropic's (ANT) successful initial public offering wasn't enough to subdue broad uncertainty over artificial intelligence safety and financing.The Dow\nSource : Yahoo Entertainment (2026-11-20)\n----------------------------------------\n\n[Article 2]\nTitle  : Wall Street stages a comeback after 7 straight days of losses\nSummary: Stock futures rebounded in premarket trading on Monday as buyers stepped back in for the holiday-shortened week after a bruising sell-off, and Nvidia (NVDA) stock surged after the company\u2019s board rein\nSource : Yahoo Entertainment (2026-11-23)\n----------------------------------------\n\n[Article 3]\nTitle  : Stocks surge as Jensen Huang's reinstatement at Nvidia sparks stunning rally\nSummary: Stocks soared on Monday as investors cheered Nvidia's (NVDA) board reinstating Jensen Huang as CEO. It marked a major rebound on Monday as buyers stepped back in for the holiday-shortened week after a\nSource : Yahoo Entertainment (2026-11-23)\n----------------------------------------\n\n[Article 4]\nTitle  : Nvidia delays key financial report, citing CEO Jensen Huang's affairs with employees\nSummary: Nvidia (NVDA) on Friday said it's delaying filing its third quarter earnings results with the Securities and Exchange Commission due to CEO Jensen Huang's affairs with Nvidia employees and former exec\nSource : Yahoo Entertainment (2026-12-04)\n----------------------------------------\n\n[Article 5]\nTitle  : Embattled Nvidia CEO reportedly involved in a 2nd extramarital affair\nSummary: Nvidia (NVDA) stock tanked in after-hours trading following a report from the New York Times that embattled Nvidia (NVDA) CEO Jensen Huang was allegedly involved in a second extramarital affair. The c\nSource : Yahoo Entertainment (2026-11-11)\n----------------------------------------"
+ }
+}

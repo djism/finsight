@@ -11,7 +11,10 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # ── LLM ───────────────────────────────────────────────────────────────────────
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-LLM_MODEL = os.getenv("LLM_MODEL", "llama-3.3-70b-versatile")
+# llama-3.3-70b-versatile was retired by Groq (404 model_not_found), which
+# broke every pipeline run. The model is env-configurable so a retirement is a
+# config change, not a code change.
+LLM_MODEL = os.getenv("LLM_MODEL", "openai/gpt-oss-120b")
 LLM_TEMPERATURE = 0.1
 
 # ── News API ──────────────────────────────────────────────────────────────────

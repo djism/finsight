@@ -58,6 +58,9 @@ jobs:
       - run: pip install -r requirements.txt
       - run: pytest tests/ -v --tb=short
         env:
+          # The eval regression gate replays recorded LLM calls (evals/cache);
+          # it never needs the API, and fails if a prompt change misses the cache.
+          FINSIGHT_REPLAY_ONLY: "1"
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           NEWS_API_KEY: ${{ secrets.NEWS_API_KEY }}
           DB_HOST: localhost

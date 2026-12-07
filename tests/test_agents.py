@@ -7,7 +7,7 @@ sys.path.append(str(Path(__file__).resolve().parents[1]))
 
 def test_config_imports():
     from config import LLM_MODEL, DB_NAME, API_PORT
-    assert LLM_MODEL == "llama-3.3-70b-versatile"
+    assert LLM_MODEL  # env-configurable; default openai/gpt-oss-120b
     assert DB_NAME == "finsight"
     assert API_PORT == 8000
 

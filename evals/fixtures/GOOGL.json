@@ -1,0 +1,424 @@
+{
+ "ticker": "GOOGL",
+ "company": "Alphabet Inc.",
+ "cik": "0001652044",
+ "snapshot_at": "2026-12-07T02:00:52+00:00",
+ "filing": {
+  "form": "10-Q",
+  "filed": "2026-10-29",
+  "accession": "0001652044-26-000084",
+  "doc": "goog-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+ },
+ "passages": [
+  {
+   "id": "xbrl:Revenue:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Revenue \u00b7 FY2024",
+   "text": "Alphabet Inc. Revenue for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:Revenues, reported in Form 10-K filed 2026-02-05: $350,018,000,000 ($350.0 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:Revenue:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Revenue \u00b7 FY2025",
+   "text": "Alphabet Inc. Revenue for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:Revenues, reported in Form 10-K filed 2026-02-05: $402,836,000,000 ($402.8 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CostOfRevenue:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Cost of revenue \u00b7 FY2024",
+   "text": "Alphabet Inc. Cost of revenue for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:CostOfRevenue, reported in Form 10-K filed 2026-02-05: $146,306,000,000 ($146.3 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CostOfRevenue:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Cost of revenue \u00b7 FY2025",
+   "text": "Alphabet Inc. Cost of revenue for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:CostOfRevenue, reported in Form 10-K filed 2026-02-05: $162,535,000,000 ($162.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingIncome:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating income \u00b7 FY2024",
+   "text": "Alphabet Inc. Operating income for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:OperatingIncomeLoss, reported in Form 10-K filed 2026-02-05: $112,390,000,000 ($112.4 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingIncome:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating income \u00b7 FY2025",
+   "text": "Alphabet Inc. Operating income for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:OperatingIncomeLoss, reported in Form 10-K filed 2026-02-05: $129,039,000,000 ($129.0 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:NetIncome:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Net income \u00b7 FY2024",
+   "text": "Alphabet Inc. Net income for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:NetIncomeLoss, reported in Form 10-K filed 2026-02-05: $100,118,000,000 ($100.1 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:NetIncome:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Net income \u00b7 FY2025",
+   "text": "Alphabet Inc. Net income for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:NetIncomeLoss, reported in Form 10-K filed 2026-02-05: $132,170,000,000 ($132.2 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:DilutedEps:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Diluted EPS \u00b7 FY2024",
+   "text": "Alphabet Inc. Diluted EPS for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:EarningsPerShareDiluted, reported in Form 10-K filed 2026-02-05: $8.04 per diluted share.",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:DilutedEps:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Diluted EPS \u00b7 FY2025",
+   "text": "Alphabet Inc. Diluted EPS for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:EarningsPerShareDiluted, reported in Form 10-K filed 2026-02-05: $10.81 per diluted share.",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ResearchAndDevelopmentExpense:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Research and development expense \u00b7 FY2024",
+   "text": "Alphabet Inc. Research and development expense for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:ResearchAndDevelopmentExpense, reported in Form 10-K filed 2026-02-05: $49,326,000,000 ($49.3 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ResearchAndDevelopmentExpense:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Research and development expense \u00b7 FY2025",
+   "text": "Alphabet Inc. Research and development expense for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:ResearchAndDevelopmentExpense, reported in Form 10-K filed 2026-02-05: $61,087,000,000 ($61.1 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingCashFlow:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating cash flow \u00b7 FY2024",
+   "text": "Alphabet Inc. Operating cash flow for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:NetCashProvidedByUsedInOperatingActivities, reported in Form 10-K filed 2026-02-05: $125,299,000,000 ($125.3 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingCashFlow:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating cash flow \u00b7 FY2025",
+   "text": "Alphabet Inc. Operating cash flow for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:NetCashProvidedByUsedInOperatingActivities, reported in Form 10-K filed 2026-02-05: $164,713,000,000 ($164.7 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CapitalExpenditures:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Capital expenditures \u00b7 FY2024",
+   "text": "Alphabet Inc. Capital expenditures for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, reported in Form 10-K filed 2026-02-05: $52,535,000,000 ($52.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CapitalExpenditures:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Capital expenditures \u00b7 FY2025",
+   "text": "Alphabet Inc. Capital expenditures for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, reported in Form 10-K filed 2026-02-05: $91,447,000,000 ($91.4 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ShareRepurchases:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Share repurchases \u00b7 FY2024",
+   "text": "Alphabet Inc. Share repurchases for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:PaymentsForRepurchaseOfCommonStock, reported in Form 10-K filed 2026-02-05: $62,222,000,000 ($62.2 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ShareRepurchases:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Share repurchases \u00b7 FY2025",
+   "text": "Alphabet Inc. Share repurchases for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:PaymentsForRepurchaseOfCommonStock, reported in Form 10-K filed 2026-02-05: $45,709,000,000 ($45.7 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "derived:RevenueGrowth:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 Revenue growth FY2025 vs FY2024",
+   "text": "Alphabet Inc. revenue changed +15.1% year over year in fiscal year 2025 (FY2025 $402.8 billion vs FY2024 $350.0 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:Revenue:FY2025",
+    "xbrl:Revenue:FY2024"
+   ]
+  },
+  {
+   "id": "derived:NetIncomeGrowth:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 Net income growth FY2025 vs FY2024",
+   "text": "Alphabet Inc. net income changed +32.0% year over year in fiscal year 2025 (FY2025 $132.2 billion vs FY2024 $100.1 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:NetIncome:FY2025",
+    "xbrl:NetIncome:FY2024"
+   ]
+  },
+  {
+   "id": "derived:OperatingIncomeGrowth:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 Operating income growth FY2025 vs FY2024",
+   "text": "Alphabet Inc. operating income changed +14.8% year over year in fiscal year 2025 (FY2025 $129.0 billion vs FY2024 $112.4 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingIncome:FY2025",
+    "xbrl:OperatingIncome:FY2024"
+   ]
+  },
+  {
+   "id": "derived:CapitalExpendituresGrowth:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 Capital expenditures growth FY2025 vs FY2024",
+   "text": "Alphabet Inc. capital expenditures changed +74.1% year over year in fiscal year 2025 (FY2025 $91.4 billion vs FY2024 $52.5 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:CapitalExpenditures:FY2025",
+    "xbrl:CapitalExpenditures:FY2024"
+   ]
+  },
+  {
+   "id": "derived:DilutedEpsGrowth:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 Diluted EPS growth FY2025 vs FY2024",
+   "text": "Alphabet Inc. diluted eps changed +34.5% year over year in fiscal year 2025 (FY2025 $10.81 vs FY2024 $8.04).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:DilutedEps:FY2025",
+    "xbrl:DilutedEps:FY2024"
+   ]
+  },
+  {
+   "id": "derived:OperatingMargin:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 operating margin FY2025",
+   "text": "Alphabet Inc. operating margin in fiscal year 2025 was 32.0% ($129.0 billion / $402.8 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingIncome:FY2025",
+    "xbrl:Revenue:FY2025"
+   ]
+  },
+  {
+   "id": "derived:NetMargin:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 net margin FY2025",
+   "text": "Alphabet Inc. net margin in fiscal year 2025 was 32.8% ($132.2 billion / $402.8 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:NetIncome:FY2025",
+    "xbrl:Revenue:FY2025"
+   ]
+  },
+  {
+   "id": "derived:RDRatio:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 R&D as a share of revenue FY2025",
+   "text": "Alphabet Inc. R&D as a share of revenue in fiscal year 2025 was 15.2% ($61.1 billion / $402.8 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:ResearchAndDevelopmentExpense:FY2025",
+    "xbrl:Revenue:FY2025"
+   ]
+  },
+  {
+   "id": "derived:FreeCashFlow:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 free cash flow FY2025",
+   "text": "Alphabet Inc. free cash flow in fiscal year 2025 (operating cash flow minus capital expenditures) was $73.3 billion ($164.7 billion - $91.4 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingCashFlow:FY2025",
+    "xbrl:CapitalExpenditures:FY2025"
+   ]
+  },
+  {
+   "id": "mdna:1",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 1",
+   "text": "Executive Overview The following table summarizes consolidated financial results (in millions, except for per share information and percentages): Three Months Ended September 30, 2025 2026 $ Change % Change Consolidated revenues $ 102,346 $ 127,577 $ 25,231 25 % Cost of revenues $ 41,369 $ 51,419 $ 10,050 24 % Operating expenses $ 29,749 $ 35,582 $ 5,833 20 % Operating income $ 31,228 $ 40,576 $ 9,348 30 % Operating margin 31 % 32 % 1 % Other income (expense), net $ 12,759 $ (8,221) $ (20,980) NM Net income available to common stockholders $ 34,979 $ 26,170 $ (8,809) (25) % Diluted net income per common share (1) $ 2.87 $ 2.12 $ (0.75) (26) % NM = Not Meaningful (1) For additional information on the calculation of diluted net income per common share, see Note 12 of the Notes to Consolidated Financial Statements included in Item 1 of this Quarterly Report on Form 10-Q. \u2022 Revenues were $127.6 billion, an increase of 25% year over year, primarily driven by an increase in Google Cloud revenues of $15.6 billion, or 103%, and an increase in Google Services revenues of $9.3 billion, or 11%. \u2022 Cost of revenues was $51.4 billion, an increase of 24% year over year, primarily driven by increases in inventory and related costs, primarily associated with the sale of TPU systems, depreciation expense, TAC, and content acquisition costs, largely for YouTube. \u2022 Operating expenses were $35.6 billion, an increase of 20% year over year, primarily driven by increases in employee compensation expenses and depreciation expense.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:2",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 2",
+   "text": "These increases were partially offset by a decrease in expenses related to legal and other matters. Other Information: \u2022 On July 2, 2026, the EC upheld its 2018 decision that certain provisions in Google's Android-related distribution agreements infringed European antitrust laws. The court-imposed fine and interest of $5.2 billion, which was previously accrued, was paid in July 2026. \u2022 During the three months ended September 30, 2026, we issued 12 million shares of Class A stock for net proceeds of $4.3 billion and 24 million shares of Class C stock for net proceeds of $8.1 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:3",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 3",
+   "text": "As of September 30, 2026, $27.6 billion remained available for future issuance under the ATM Program. \u2022 In the third quarter of 2026, we issued senior unsecured notes for net proceeds of $28.7 billion, to be used for general corporate purposes. \u2022 In October 2026, Waymo entered into a Credit Agreement for a $5.0 billion senior secured term loan that matures in October 2032. The term loan bears interest at a rate equal to Term SOFR plus 5.25% and is secured by certain assets and subsidiaries of Waymo, subject to specified carve-outs.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:4",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 4",
+   "text": "The obligations under the term loan are not guaranteed by Alphabet or any of its other subsidiaries. \u2022 Operating cash flow was $42.3 billion for the three months ended September 30, 2026. \u2022 Capital expenditures, which primarily reflected investments in technical infrastructure, were $51.4 billion for the three months ended September 30, 2026. \u2022 As of September 30, 2026, we had 204,757 employees. 48 We are monitoring ongoing developments surrounding geopolitical tension, international trade, and the macroeconomic environment. As a result, we may experience direct and indirect effects on our business, operations, and financial results. Our past results may not be indicative of our future performance, and our financial results may differ materially from historical trends.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:5",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 5",
+   "text": "Financial Results Revenues The following table presents revenues by type (in millions): Three Months Ended Nine Months Ended September 30, September 30, 2025 2026 2025 2026 Google Search & other $ 56,567 $ 63,350 $ 161,459 $ 187,020 YouTube ads 10,261 11,207 28,984 32,145 Google Network 7,354 7,455 21,964 21,729 Google advertising 74,182 82,012 212,407 240,894 Google subscriptions, platforms, and devices 12,870 14,290 34,452 39,585 Google Services total 87,052 96,302 246,859 280,479 Google Cloud 15,157 30,709 41,041 75,505 Other Bets 344 372 1,167 1,165 Hedging gains (losses) (207) 194 (60) 120 Total revenues $ 102,346 $ 127,577 $ 289,007 $ 357,269 Google Services Google Advertising Google Search & other Google Search & other revenues increased $6.8 billion and $25.6 billion from the three and nine months ended September 30, 2025 to the three and nine months ended September 30, 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:6",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 6",
+   "text": "The overall growth was driven by interrelated factors including increases in search queries resulting from growth in user adoption and usage on mobile devices; growth in advertiser spending; and improvements we have made in ad formats and delivery. YouTube ads YouTube ads revenues increased $946 million and $3.2 billion from the three and nine months ended September 30, 2025 to the three and nine months ended September 30, 2026. The growth was driven by our brand advertising products followed by our direct response advertising products, both of which benefited from increased spending by our advertisers. Google Network Google Network revenues increased $101 million from the three months ended September 30, 2025 to the three months ended September 30, 2026, primarily due to an increase in AdMob revenues. The overall increase was partially offset by a decrease in AdSense revenues.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:7",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 7",
+   "text": "Google Network revenues decreased $235 million from the nine months ended September 30, 2025 to the nine months ended September 30, 2026, primarily due to a decrease in AdSense revenues, partially offset by an increase in AdMob revenues.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:8",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 8",
+   "text": "Monetization Metrics The following table presents changes in monetization metrics for Google Search & other revenues (paid clicks and cost-per-click) and Google Network revenues (impressions and cost-per-impression), expressed as a percentage, from the three and nine months ended September 30, 2025 to the three and nine months ended September 30, 2026: 49 Three Months Ended Nine Months Ended September 30, 2026 September 30, 2026 Google Search & other Paid clicks change 8 % 11 % Cost-per-click change 4 % 4 % Google Network Impressions change (14) % (11) % Cost-per-impression change 14 % 11 % Changes in paid clicks and impressions are driven by a number of interrelated factors, including changes in advertiser spending; ongoing product and policy changes; and, as it relates to paid clicks, fluctuations in search queries resulting from changes in user adoption and usage, primarily on mobile devices.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:9",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 9",
+   "text": "Changes in cost-per-click and cost-per-impression are driven by a number of interrelated factors including changes in device mix, geographic mix, advertiser spending, ongoing product and policy changes, product mix, property mix, and changes in foreign currency exchange rates. Google Subscriptions, Platforms, and Devices Google subscriptions, platforms, and devices revenues increased $1.4 billion from the three months ended September 30, 2025 to the three months ended September 30, 2026. The growth was primarily driven by increases in subscriptions and devices revenues. The increase in subscriptions revenues was primarily due to the contribution from growth in paid subscriptions across both YouTube services and Google One. The increase in devices revenues was primarily driven by increased sales of Pixel devices.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:10",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 10",
+   "text": "Google subscriptions, platforms, and devices revenues increased $5.1 billion from the nine months ended September 30, 2025 to the nine months ended September 30, 2026. The growth was primarily driven by an increase in subscriptions revenues. This increase was primarily due to the contribution from growth in paid subscriptions across both YouTube services and Google One. Google Cloud Google Cloud revenues increased $15.6 billion from the three months ended September 30, 2025 to the three months ended September 30, 2026, primarily driven by growth in Google Cloud Platform, largely from infrastructure and platform services, and TPU system sales. Google Cloud revenues increased $34.5 billion from the nine months ended September 30, 2025 to the nine months ended September 30, 2026, primarily driven by growth in Google Cloud Platform largely from infrastructure and platform services.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:11",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 11",
+   "text": "Revenues by Geography The following table presents revenues by geography as a percentage of revenues, determined based on the addresses of our customers: Three Months Ended Nine Months Ended September 30, September 30, 2025 2026 2025 2026 United States 48 % 53 % 48 % 51 % EMEA 29 % 26 % 29 % 27 % APAC 17 % 16 % 17 % 16 % Other Americas 6 % 5 % 6 % 6 % Hedging gains (losses) 0 % 0 % 0 % 0 % For additional information, see Note 2 of the Notes to Consolidated Financial Statements included in Item 1 of this Quarterly Report on Form 10-Q.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:12",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-29 \u00b7 MD&A \u00b7 part 12",
+   "text": "Costs and Expenses 50 Cost of Revenues The following table presents cost of revenues, including TAC (in millions, except percentages): Three Months Ended Nine Months Ended September 30, September 30, 2025 2026 2025 2026 TAC $ 14,876 $ 16,366 $ 43,329 $ 47,773 Other cost of revenues 26,493 35,053 73,439 90,860 Total cost of revenues $ 41,369 $ 51,419 $ 116,768 $ 138,63",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:1",
+   "source": "news",
+   "title": "newsBTC \u00b7 2026-11-09",
+   "text": "Trade Tokenized US Stocks on HTX! HTX Launches Tokenized US Stocks for Spot Trading, with Zero Fees to Kick Off the Trading Carnival Apia, Samoa, November 9, 2026 \u2013 As traditional finance and blockchain become increasingly interconnected and barriers between asset classes break down, the ability to offer users one-stop access to both crypto and US stock trading is becoming an essential cap\u2026",
+   "url": "https://www.newsbtc.com/news/trade-tokenized-us-stocks-on-htx-htx-launches-tokenized-us-stocks-for-spot-trading-with-zero-fees-to-kick-off-the-trading-carnival/",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:2",
+   "source": "news",
+   "title": "CNBC \u00b7 2026-11-19",
+   "text": "Cramer: My favorite chartist sees two major signs of a rally brewing in Alphabet stock Jim Cramer said that veteran chartist Larry Williams sees bullish signals in Alphabet\u2019s charts.",
+   "url": "https://www.cnbc.com/2026/11/19/alphabet-stock-larry-williams-rally-signals.html",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:3",
+   "source": "news",
+   "title": "Pypi.org \u00b7 2026-11-13",
+   "text": "risk-aware-trading-agents added to PyPI Risk-aware AI trading agents for US stocks, with news backtesting that cannot see the future: FOMC/CPI/VIX-aware market regimes, EMA 50/100/200 dip buying with earnings checks, cross-verified news (Finviz + RSS + SEC), a 30% cash floor, a point-in-time 2026 r\u2026",
+   "url": "https://pypi.org/project/risk-aware-trading-agents/",
+   "scale_hint": 1.0,
+   "derived_from": []
+  }
+ ],
+ "v1": {
+  "filings_text": "=== STRUCTURED FINANCIAL DATA (SEC XBRL) ===\nCompany: Alphabet Inc. (GOOGL)\nCIK: 0001652044\nRevenue: $402,836,000,000 (period ending 2025-12-31)\nNet Income: $132,170,000,000\nEPS: $10.91\n\n=== 10-Q (2026-10-29) ===\ngoog-20260930 FALSE 2026 Q3 0001652044 --12-31 P1Y0M00D http://fasb.org/us-gaap/2026#Revenues http://fasb.org/us-gaap/2026#NonoperatingIncomeExpense http://fasb.org/us-gaap/2026#Revenues http://fasb.org/us-gaap/2026#NonoperatingIncomeExpense http://fasb.org/us-gaap/2026#Revenues http://fasb.org/us-gaap/2026#NonoperatingIncomeExpense http://fasb.org/us-gaap/2026#Revenues http://fasb.org/us-gaap/2026#NonoperatingIncomeExpense http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent P1Y P1Y P3Y 5 477 907 437 xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure goog:investment iso4217:AUD iso4217:EUR goog:investigation goog:day 0001652044 2026-01-01 2026-09-30 0001652044 us-gaap:CommonClassAMember 2026-01-01 2026-09-30 0001652044 goog:CapitalClassCMember 2026-01-01 2026-09-30 0001652044 goog:DepositarySharesSeriesAMandatoryConvertiblePreferredStockMember 2026-01-01 2026-09-30 0001652044 goog:DepositarySharesSeriesBMandatoryConvertiblePreferredStockMember 2026-01-01 2026-09-30 0001652044 goog:A2.375SeniorNotesDue2028Member 2026-01-01 2026-09-30 0001652044 goog:A2.500SeniorNotesDue2029Member 2026-01-01 2026-09-30 0001652044 goog:A4.125SeniorNotesDue2029Member 2026-01-01 2026-09-30 0001652044 goog:A3.200SeniorNotesDue2030Member 2026-01-01 2026-09-30 0001652044 goog:A2.875SeniorNotesDue2031Member 2026-01-01 2026-09-30 0001652044 goog:A3.450SeniorNotesDue2032Member 2026-01-01 2026-09-30 0001652044 goog:A4.625SeniorNotesDue2032Member 2026-01-01 2026-09-30 0001652044 goog:A3.000SeniorNotesDue2033Member 2026-01-01 2026-09-30 0001652044 goog:A3.125SeniorNotesDue2034Member 2026-01-01 2026-09-30 0001652044 goog:A3.625SeniorNotesDue2034Member 2026-01-01 2026-09-30 0001652044 goog:A3.375SeniorNotesDue2037Member 2026-01-01 2026-09-30 0001652044 goog:A3.500SeniorNotesDue2038Member 2026-01-01 2026-09-30 0001652044 goog:A4.100SeniorNotesDue2039Member 2026-01-01 2026-09-30 0001652044 goog:A5.500SeniorNotesDue2041Member 2026-01-01 2026-09-30 0001652044 goog:A4.000SeniorNotesDue2044Member 2026-01-01 2026-09-30 0001652044 goog:A3.875SeniorNotesDue2045Member 2026-01-01 2026-09-30 0001652044 goog:A4.500SeniorNotesDue2045Member 2026-01-01 2026-09-30 0001652044 goog:A4.000SeniorNotesDue2054Member 2026-01-01 2026-09-30 0001652044 goog:A5.875SeniorNotesDue2058Member 2026-01-01 2026-09-30 0001652044 goog:A4.800SeniorNotesDue2063Member 2026-01-01 2026-09-30 0001652044 goog:A4.375SeniorNotesDue2064Member 2026-01-01 2026-09-30 0001652044 goog:A6.125SeniorNotesDue2126Member 2026-01-01 2026-09-30 000165\n\n=== 10-Q (2026-07-23) ===\ngoog-20260630 FALSE 2026 Q2 0001652044 --12-31 P1Y0M00D http://fasb.org/us-gaap/2026#Revenues http://fasb.org/us-gaap/2026#NonoperatingIncomeExpense http://fasb.org/us-gaap/2026#Revenues http://fasb.org/us-gaap/2026#NonoperatingIncomeExpense http://fasb.org/us-gaap/2026#Revenues http://fasb.org/us-gaap/2026#NonoperatingIncomeExpense http://fasb.org/us-gaap/2026#Revenues http://fasb.org/us-gaap/2026#NonoperatingIncomeExpense http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#OtherAssetsCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2026#OtherLiabilitiesNoncurrent P1Y P1Y P2Y 5 xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure iso4217:GBP iso4217:CHF iso4217:EUR iso4217:CAD iso4217:JPY goog:investigation goog:day 0001652044 2026-01-01 2026-06-30 0001652044 us-gaap:CommonClassAMember 2026-01-01 2026-06-30 0001652044 goog:CapitalClassCMember 2026-01-01 2026-06-30 0001652044 goog:DepositarySharesSeriesAMandatoryConvertiblePreferredStockMember 2026-01-01 2026-06-30 0001652044 goog:DepositarySharesSeriesBMandatoryConvertiblePreferredStockMember 2026-01-01 2026-06-30 0001652044 goog:A2.375SeniorNotesDue2028Member 2026-01-01 2026-06-30 0001652044 goog:A2.500SeniorNotesDue2029Member 2026-01-01 2026-06-30 0001652044 goog:A4.125SeniorNotesDue2029Member 2026-01-01 2026-06-30 0001652044 goog:A3.200SeniorNotesDue2030Member 2026-01-01 2026-06-30 0001652044 goog:A2.875SeniorNotesDue2031Member 2026-01-01 2026-06-30 0001652044 goog:A3.450SeniorNotesDue2032Member 2026-01-01 2026-06-30 0001652044 goog:A4.625SeniorNotesDue2032Member 2026-01-01 2026-06-30 0001652044 goog:A3.000SeniorNotesDue2033Member 2026-01-01 2026-06-30 0001652044 goog:A3.125SeniorNotesDue2034Member 2026-01-01 2026-06-30 0001652044 goog:A3.625SeniorNotesDue2034Member 2026-01-01 2026-06-30 0001652044 goog:A3.375SeniorNotesDue2037Member 2026-01-01 2026-06-30 0001652044 goog:A3.500SeniorNotesDue2038Member 2026-01-01 2026-06-30 0001652044 goog:A4.100SeniorNotesDue2039Member 2026-01-01 2026-06-30 0001652044 goog:A5.500SeniorNotesDue2041Member 2026-01-01 2026-06-30 0001652044 goog:A4.000SeniorNotesDue2044Member 2026-01-01 2026-06-30 0001652044 goog:A3.875SeniorNotesDue2045Member 2026-01-01 2026-06-30 0001652044 goog:A4.500SeniorNotesDue2045Member 2026-01-01 2026-06-30 0001652044 goog:A4.000SeniorNotesDue2054Member 2026-01-01 2026-06-30 0001652044 goog:A5.875SeniorNotesDue2058Member 2026-01-01 2026-06-30 0001652044 goog:A4.800SeniorNotesDue2063Member 2026-01-01 2026-06-30 0001652044 goog:A4.375SeniorNotesDue2064Member 2026-01-01 2026-06-30 0001652044 goog:A6.125SeniorNotesDue2126Member 2026-01-01 2026-06-3",
+  "news_text": "RECENT NEWS FOR GOOGL:\n========================================\n\n[Article 1]\nTitle  : Trade Tokenized US Stocks on HTX! HTX Launches Tokenized US Stocks for Spot Trading, with Zero Fees to Kick Off the Trading Carnival\nSummary: Apia, Samoa, November 9, 2026 \u2013 As traditional finance and blockchain become increasingly interconnected and barriers between asset classes break down, the ability to offer users one-stop access to bo\nSource : newsBTC (2026-11-09)\n----------------------------------------\n\n[Article 2]\nTitle  : Cramer: My favorite chartist sees two major signs of a rally brewing in Alphabet stock\nSummary: Jim Cramer said that veteran chartist Larry Williams sees bullish signals in Alphabet\u2019s charts.\nSource : CNBC (2026-11-19)\n----------------------------------------\n\n[Article 3]\nTitle  : risk-aware-trading-agents added to PyPI\nSummary: Risk-aware AI trading agents for US stocks, with news backtesting that cannot see the future: FOMC/CPI/VIX-aware market regimes, EMA 50/100/200 dip buying with earnings checks, cross-verified news (Fi\nSource : Pypi.org (2026-11-13)\n----------------------------------------"
+ }
+}

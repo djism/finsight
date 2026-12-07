@@ -19,3 +19,10 @@ backend/output/generated/
 
 # Mac
 .DS_Store
+
+# Demo build
+demo/node_modules/
+demo/dist/
+
+# Personal notes
+INTERVIEW_PREP.md

@@ -92,7 +92,8 @@ async def analyze_ticker(request: AnalyzeRequest):
             metrics=metrics,
             flagged_claims=flagged,
             sources=result.get("sources"),
-            created_at=result.get("created_at")
+            created_at=result.get("created_at"),
+            verification=result.get("verification")
         )
 
     except HTTPException:

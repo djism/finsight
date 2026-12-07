@@ -1,0 +1,379 @@
+{
+ "ticker": "AMZN",
+ "company": "AMAZON.COM, INC.",
+ "cik": "0001018724",
+ "snapshot_at": "2026-12-07T02:01:03+00:00",
+ "filing": {
+  "form": "10-Q",
+  "filed": "2026-10-30",
+  "accession": "0001018724-26-000040",
+  "doc": "amzn-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+ },
+ "passages": [
+  {
+   "id": "xbrl:Revenue:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Revenue \u00b7 FY2024",
+   "text": "AMAZON.COM, INC. Revenue for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, reported in Form 10-K filed 2026-02-06: $637,959,000,000 ($638.0 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:Revenue:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Revenue \u00b7 FY2025",
+   "text": "AMAZON.COM, INC. Revenue for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, reported in Form 10-K filed 2026-02-06: $716,924,000,000 ($716.9 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CostOfRevenue:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Cost of revenue \u00b7 FY2024",
+   "text": "AMAZON.COM, INC. Cost of revenue for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:CostOfGoodsAndServicesSold, reported in Form 10-K filed 2026-02-06: $326,288,000,000 ($326.3 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CostOfRevenue:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Cost of revenue \u00b7 FY2025",
+   "text": "AMAZON.COM, INC. Cost of revenue for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:CostOfGoodsAndServicesSold, reported in Form 10-K filed 2026-02-06: $356,414,000,000 ($356.4 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingIncome:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating income \u00b7 FY2024",
+   "text": "AMAZON.COM, INC. Operating income for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:OperatingIncomeLoss, reported in Form 10-K filed 2026-02-06: $68,593,000,000 ($68.6 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingIncome:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating income \u00b7 FY2025",
+   "text": "AMAZON.COM, INC. Operating income for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:OperatingIncomeLoss, reported in Form 10-K filed 2026-02-06: $79,975,000,000 ($80.0 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:NetIncome:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Net income \u00b7 FY2024",
+   "text": "AMAZON.COM, INC. Net income for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:NetIncomeLoss, reported in Form 10-K filed 2026-02-06: $59,248,000,000 ($59.2 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:NetIncome:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Net income \u00b7 FY2025",
+   "text": "AMAZON.COM, INC. Net income for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:NetIncomeLoss, reported in Form 10-K filed 2026-02-06: $77,670,000,000 ($77.7 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:DilutedEps:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Diluted EPS \u00b7 FY2024",
+   "text": "AMAZON.COM, INC. Diluted EPS for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:EarningsPerShareDiluted, reported in Form 10-K filed 2026-02-06: $5.53 per diluted share.",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:DilutedEps:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Diluted EPS \u00b7 FY2025",
+   "text": "AMAZON.COM, INC. Diluted EPS for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:EarningsPerShareDiluted, reported in Form 10-K filed 2026-02-06: $7.17 per diluted share.",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingCashFlow:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating cash flow \u00b7 FY2024",
+   "text": "AMAZON.COM, INC. Operating cash flow for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:NetCashProvidedByUsedInOperatingActivities, reported in Form 10-K filed 2026-02-06: $115,877,000,000 ($115.9 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:OperatingCashFlow:FY2025",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Operating cash flow \u00b7 FY2025",
+   "text": "AMAZON.COM, INC. Operating cash flow for fiscal year 2025 (period 2025-01-01 to 2025-12-31), us-gaap:NetCashProvidedByUsedInOperatingActivities, reported in Form 10-K filed 2026-02-06: $139,514,000,000 ($139.5 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CapitalExpenditures:FY2015",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Capital expenditures \u00b7 FY2015",
+   "text": "AMAZON.COM, INC. Capital expenditures for fiscal year 2015 (period 2015-01-01 to 2015-12-31), us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, reported in Form 10-K filed 2017-02-10: $4,589,000,000 ($4.6 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:CapitalExpenditures:FY2016",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Capital expenditures \u00b7 FY2016",
+   "text": "AMAZON.COM, INC. Capital expenditures for fiscal year 2016 (period 2016-01-01 to 2016-12-31), us-gaap:PaymentsToAcquirePropertyPlantAndEquipment, reported in Form 10-K filed 2017-02-10: $6,737,000,000 ($6.7 billion).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ShareRepurchases:FY2023",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Share repurchases \u00b7 FY2023",
+   "text": "AMAZON.COM, INC. Share repurchases for fiscal year 2023 (period 2023-01-01 to 2023-12-31), us-gaap:PaymentsForRepurchaseOfCommonStock, reported in Form 10-K filed 2025-02-07: $0 ($0).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "xbrl:ShareRepurchases:FY2024",
+   "source": "xbrl",
+   "title": "SEC XBRL \u00b7 Share repurchases \u00b7 FY2024",
+   "text": "AMAZON.COM, INC. Share repurchases for fiscal year 2024 (period 2024-01-01 to 2024-12-31), us-gaap:PaymentsForRepurchaseOfCommonStock, reported in Form 10-K filed 2025-02-07: $0 ($0).",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "derived:RevenueGrowth:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 Revenue growth FY2025 vs FY2024",
+   "text": "AMAZON.COM, INC. revenue changed +12.4% year over year in fiscal year 2025 (FY2025 $716.9 billion vs FY2024 $638.0 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:Revenue:FY2025",
+    "xbrl:Revenue:FY2024"
+   ]
+  },
+  {
+   "id": "derived:NetIncomeGrowth:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 Net income growth FY2025 vs FY2024",
+   "text": "AMAZON.COM, INC. net income changed +31.1% year over year in fiscal year 2025 (FY2025 $77.7 billion vs FY2024 $59.2 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:NetIncome:FY2025",
+    "xbrl:NetIncome:FY2024"
+   ]
+  },
+  {
+   "id": "derived:OperatingIncomeGrowth:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 Operating income growth FY2025 vs FY2024",
+   "text": "AMAZON.COM, INC. operating income changed +16.6% year over year in fiscal year 2025 (FY2025 $80.0 billion vs FY2024 $68.6 billion).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingIncome:FY2025",
+    "xbrl:OperatingIncome:FY2024"
+   ]
+  },
+  {
+   "id": "derived:DilutedEpsGrowth:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 Diluted EPS growth FY2025 vs FY2024",
+   "text": "AMAZON.COM, INC. diluted eps changed +29.7% year over year in fiscal year 2025 (FY2025 $7.17 vs FY2024 $5.53).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:DilutedEps:FY2025",
+    "xbrl:DilutedEps:FY2024"
+   ]
+  },
+  {
+   "id": "derived:OperatingMargin:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 operating margin FY2025",
+   "text": "AMAZON.COM, INC. operating margin in fiscal year 2025 was 11.2% ($80.0 billion / $716.9 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:OperatingIncome:FY2025",
+    "xbrl:Revenue:FY2025"
+   ]
+  },
+  {
+   "id": "derived:NetMargin:FY2025",
+   "source": "derived",
+   "title": "Computed \u00b7 net margin FY2025",
+   "text": "AMAZON.COM, INC. net margin in fiscal year 2025 was 10.8% ($77.7 billion / $716.9 billion revenue).",
+   "url": null,
+   "scale_hint": 1.0,
+   "derived_from": [
+    "xbrl:NetIncome:FY2025",
+    "xbrl:Revenue:FY2025"
+   ]
+  },
+  {
+   "id": "mdna:1",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 1",
+   "text": "Overview Macroeconomic factors, including changes in inflation and interest rates, resource and supply volatility, global economic and geopolitical developments, including unpredictable shifts in global tariff and trade policies, and the development and adoption of technologies and services, including artificial intelligence, have direct and indirect impacts on our results of operations that are difficult to predict, isolate, and quantify. These could affect customer demand for our products and services, our ability to forecast growth needs, expenses, and benefits from new technologies. Further, we expect to continue making additional investments in our artificial intelligence initiatives. We expect some or all of these factors to continue to impact our results of operations into Q4 2026. Net Sales Net sales include product and service sales.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:2",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 2",
+   "text": "Product sales represent revenue from the sale of products and related shipping fees and digital media content where we record revenue gross. Service sales primarily represent third-party seller fees, which include commissions and any related fulfillment and shipping fees, AWS sales, advertising services, Amazon Prime membership fees, and certain digital media content subscriptions.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:3",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 3",
+   "text": "Net sales information is as follows (in millions): Three Months Ended September 30, Nine Months Ended September 30, 2025 2026 2025 2026 Net Sales: North America $ 106,267 $ 112,852 $ 299,222 $ 333,172 International 40,896 43,108 111,170 125,094 AWS 33,006 45,984 93,146 125,803 Consolidated $ 180,169 $ 201,944 $ 503,538 $ 584,069 Year-over-year Percentage Growth: North America 11 % 6 % 10 % 11 % International 14 5 12 13 AWS 20 39 18 35 Consolidated 13 12 12 16 Year-over-year Percentage Growth, excluding the effect of foreign exchange rates: North America 11 % 6 % 10 % 11 % International 10 8 10 11 AWS 20 39 18 35 Consolidated 12 13 12 16 Net Sales Mix: North America 59 % 56 % 59 % 57 % International 23 21 22 21 AWS 18 23 19 22 Consolidated 100 % 100 % 100 % 100 % Sales increased 12% in Q3 2026, and 16% for the nine months ended September 30, 2026 compared to the comparable prior year periods.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:4",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 4",
+   "text": "Changes in foreign exchange rates reduced net sales by $896 million for Q3 2026, and increased net sales by $2.1 billion for the nine months ended September 30, 2026. For a discussion of the effect of foreign exchange rates on sales growth, see \u201cEffect of Foreign Exchange Rates\u201d below. North America sales increased 6% in Q3 2026, and 11% for the nine months ended September 30, 2026 compared to the comparable prior year periods. The sales growth primarily reflects increased unit sales, including sales by third-party sellers, advertising sales, and subscription services. Increased unit sales were driven largely by our continued focus on price, selection, and 30 Table of Contents convenience for our customers, including from our fast shipping offers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:5",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 5",
+   "text": "Changes in foreign exchange rates did not significantly impact North America net sales for Q3 2026, but increased North America net sales by $502 million for the nine months ended September 30, 2026. International sales increased 5% in Q3 2026, and 13% for the nine months ended September 30, 2026 compared to the comparable prior year periods. The sales growth primarily reflects increased unit sales, including sales by third-party sellers, advertising sales, and subscription services. Increased unit sales were driven largely by our continued focus on price, selection, and convenience for our customers, including from our fast shipping offers. Changes in foreign exchange rates reduced International net sales by $927 million for Q3 2026, and increased International net sales by $1.5 billion for the nine months ended September 30, 2026 .",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:6",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 6",
+   "text": "AWS sales increased 39% in Q3 2026, and 35% for the nine months ended September 30, 2026 compared to the comparable prior year periods. The sales growth primarily reflects increased customer usage, partially offset by pricing changes primarily driven by long-term customer contracts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:7",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 7",
+   "text": "Operating Expenses Information about operating expenses is as follows (in millions): Three Months Ended September 30, Nine Months Ended September 30, 2025 2026 2025 2026 Operating Expenses: Cost of sales $ 88,670 $ 94,573 $ 246,455 $ 277,814 Fulfillment 27,679 29,997 78,248 86,919 Technology and infrastructure 28,962 34,814 79,122 97,539 Sales and marketing 11,686 11,649 32,865 33,661 General and administrative 2,875 2,701 8,468 8,076 Other operating expense (income), net 2,875 134 3,382 671 Total operating expenses $ 162,747 $ 173,868 $ 448,540 $ 504,680 Year-over-year Percentage Growth (Decline): Cost of sales 10 % 7 % 8 % 13 % Fulfillment 12 8 11 11 Technology and infrastructure 30 20 22 23 Sales and marketing 10 \u2014 7 2 General and administrative 6 (6) \u2014 (5) Other operating expense (income), net 994 (95) 476 (80) Percent of Net Sales: Cost of sales 49.2 % 46.8 % 48.9 % 47.6 % Fulfillment 15.4 14.9 15.5 14.9 Technology and infrastructure 16.1 17.2 15.7 16.7 Sales and marketing 6.5 5.8 6.5 5.8 General and administrative 1.6 1.3 1.7 1.4 Other operating expense (income), net 1.6 0.1 0.7 0.1 Cost of Sales Cost of sales primarily consists of the purchase price of consumer products, inbound and outbound shipping costs, including costs related to sortation and delivery centers and where we are the transportation service provider, and digital media content costs where we record revenue gross, including video and music.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:8",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 8",
+   "text": "The increase in cost of sales in Q3 2026 and for the nine months ended September 30, 2026, compared to the comparable prior year periods, is primarily due to increased product and shipping costs resulting from increased sales, partially offset by operational efficiencies. Changes in foreign exchange rates reduced cost of sales by $619 million for Q3 2026, and increased cost of sales by $1.2 billion for the nine months ended September 30, 2026. 31 Table of Contents Shipping costs were $25.3 billion and $28.3 billion in Q3 2025 and Q3 2026, and $71.2 billion and $81.9 billion for the nine months ended September 30, 2025 and 2026. Shipping costs to receive products from our suppliers are included in our inventory and recognized as cost of sales upon sale of products to our customers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:9",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 9",
+   "text": "We expect our cost of shipping to continue to increase to the extent our customers accept and use our shipping offers at an increasing rate, we use more expensive shipping methods, and we offer additional services. We seek to mitigate costs of shipping over time in part through achieving higher sales volumes, optimizing our fulfillment network, negotiating better terms with our suppliers, and achieving better operating efficiencies. We believe that offering low prices to our customers is fundamental to our future success, and one way we offer lower prices is through shipping offers. Costs to operate our AWS segment are primarily classified as \u201cTechnology and infrastructure\u201d as we leverage a shared infrastructure that supports both our internal technology requirements and external sales to AWS customers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:10",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 10",
+   "text": "Fulfillment Fulfillment costs primarily consist of those costs incurred in operating and staffing our North America and International fulfillment centers, physical stores, and customer service centers and payment processing costs.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:11",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 11",
+   "text": "While AWS payment processing and related transaction costs are included in \u201cFulfillment,\u201d AWS costs are primarily classified as \u201cTechnology and infrastructure.\u201d Fulfillment costs as a percentage of net sales may vary due to several factors, such as payment processing and related transaction costs, our level of productivity and accuracy, changes in volume, size, and weight of units received and fulfilled, the extent to which third-party sellers utilize Fulfillment by Amazon services, timing of fulfillment network and physical store expansion, the extent we utilize fulfillment services provided by third parties, mix of products and services sold, and our ability to affect customer service contacts per unit by implementing improvements in our operations and enhancements to our customer self-service features.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "mdna:12",
+   "source": "filing",
+   "title": "10-Q filed 2026-10-30 \u00b7 MD&A \u00b7 part 12",
+   "text": "Additionally, sales by our sellers have higher payment processing and related transaction costs as a percentage of net sales compared to our retail sales because payment processing costs are based on the gross purchase price of underlying transactions. The increase in fulfillment costs in Q3 2026 and for the nine months ended September 30, 2026, compared to the comparable prior year periods, is primarily due to increased sales and investments in our fulfillment network, partially offset by operational efficiencies. Changes in foreign exchange rates reduced fulfillment costs by $127 million for Q3 2026, and increased fulfillment costs by $396 million for the nine months ended September 30, 2026. We seek to expand our fulfillment network to accommodate a greater selection and in-stock inventory levels and to meet anticipated shipment volumes from sales of our own pr",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "scale_hint": 1000000.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:1",
+   "source": "news",
+   "title": "Biztoc.com \u00b7 2026-11-17",
+   "text": "Stock Market Today: Dow Jones, S&P 500 Futures Fall Ahead of Nvidia's Q3 Earnings\u2014 CBRS, AMZN, RCAT in Focus\u2026 U.S. stock futures fell on Tuesday, as the Dow Jones, S&P 500, and Nasdaq 100 indices declined, following Monday's lower close.",
+   "url": "https://biztoc.com/x/410b3c9070a60cb3",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:2",
+   "source": "news",
+   "title": "Freerepublic.com \u00b7 2026-11-19",
+   "text": "Anthropic hits $2 trillion market value in IPO debut; major indexes fall Anthropic's IPO is having a blockbuster first day following the AI lab's record-setting fundraising. Shares opened more than 30% above their offering price on Thursday at $111.50 a share, conferring a $2 trillion market value -- a level exceeded by only a han\u2026",
+   "url": "https://freerepublic.com/focus/f-chat/4403659/posts",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:3",
+   "source": "news",
+   "title": "Pypi.org \u00b7 2026-11-13",
+   "text": "risk-aware-trading-agents added to PyPI Risk-aware AI trading agents for US stocks, with news backtesting that cannot see the future: FOMC/CPI/VIX-aware market regimes, EMA 50/100/200 dip buying with earnings checks, cross-verified news (Finviz + RSS + SEC), a 30% cash floor, a point-in-time 2026 r\u2026",
+   "url": "https://pypi.org/project/risk-aware-trading-agents/",
+   "scale_hint": 1.0,
+   "derived_from": []
+  },
+  {
+   "id": "news:4",
+   "source": "news",
+   "title": "Ibtimes.com.au \u00b7 2026-11-09",
+   "text": "Amazon Stock Climbs 3.5% After JPMorgan Names It a Top AI Pick, Citing Faster AWS Growth and $1 Trillion Goal Amazon shares gained 3.5% after JPMorgan named the company a top artificial intelligence pick, citing expected AWS growth and improving returns on cloud and AI investment.",
+   "url": "https://www.ibtimes.com.au/amazon-shares-rise-jpmorgan-top-ai-pick-1878224",
+   "scale_hint": 1.0,
+   "derived_from": []
+  }
+ ],
+ "v1": {
+  "filings_text": "=== STRUCTURED FINANCIAL DATA (SEC XBRL) ===\nCompany: AMAZON.COM, INC. (AMZN)\nCIK: 0001018724\nRevenue: $716,924,000,000 (period ending 2025-12-31)\nNet Income: $77,670,000,000\nEPS: $7.29\n\n=== 10-Q (2026-10-30) ===\namzn-20260930 false 2026 Q3 0001018724 12/31 P4Y0M P4Y0M http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://www.amazon.com/20260930#LeaseLiabilityNoncurrent http://www.amazon.com/20260930#LeaseLiabilityNoncurrent http://www.amazon.com/20260930#LeaseLiabilityNoncurrent http://www.amazon.com/20260930#LeaseLiabilityNoncurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://www.amazon.com/20260930#LeaseLiabilityNoncurrent http://www.amazon.com/20260930#LeaseLiabilityNoncurrent http://www.amazon.com/20260930#LeaseLiabilityNoncurrent http://www.amazon.com/20260930#LeaseLiabilityNoncurrent P1Y 364 364 P2Y 50 375 xbrli:shares iso4217:USD iso4217:USD xbrli:shares utr:MWh xbrli:pure amzn:complaint amzn:case amzn:lawsuit iso4217:EUR iso4217:CHF iso4217:CAD iso4217:GBP amzn:extension amzn:segment 0001018724 2026-01-01 2026-09-30 0001018724 us-gaap:CommonStockMember 2026-01-01 2026-09-30 0001018724 amzn:FloatingRateNotesDue2028Member 2026-01-01 2026-09-30 0001018724 amzn:A2.800NotesDue2028Member 2026-01-01 2026-09-30 0001018724 amzn:A3.100NotesDue2030Member 2026-01-01 2026-09-30 0001018724 amzn:A3.350NotesDue2032Member 2026-01-01 2026-09-30 0001018724 amzn:A3.700NotesDue2035Member 2026-01-01 2026-09-30 0001018724 amzn:A4.050NotesDue2039Member 2026-01-01 2026-09-30 0001018724 amzn:A4.450NotesDue2045Member 2026-01-01 2026-09-30 0001018724 amzn:A4.850NotesDue2064Member 2026-01-01 2026-09-30 0001018724 amzn:A5.200NotesDue2029Member 2026-01-01 2026-09-30 0001018724 amzn:A5.550NotesDue2032Member 2026-01-01 2026-09-30 0001018724 amzn:A6.250NotesDue2038Member 2026-01-01 2026-09-30 0001018724 amzn:A6.650NotesDue2045Member 2026-01-01 2026-09-30 0001018724 2026-10-21 0001018724 2025-06-30 0001018724 2026-06-30 0001018724 2024-12-31 0001018724 2025-12-31 0001018724 2024-09-30 0001018724 2025-09-30 0001018724 2025-07-01 2025-09-30 0001018724 2026-07-01 2026-09-30 0001018724 2025-01-01 2025-09-30 0001018724 2024-10-01 2025-09-30 0001018724 2025-10-01 2026-09-30 0001018724 2026-09-30 0001018724 us-gaap:ProductMember 2025-07-01 2025-09-30 0001018724 us-gaap:ProductMember 2026-07-01 2026-09-30 0001018724 us-gaap:ProductMember 2025-01-01 2025-09-30 0001018724 us-gaap:ProductMember 2026-01-01 2026-09-30 0001018724 us-gaap:ServiceMember 2025-07-01 2025-09-30 0001018724 us-gaap:ServiceMember 2026-07-01 2026-09-30 0001018724 us-gaap:ServiceMember 2025-01-01 2025-09-30 0001018724 us\n\n=== 10-Q (2026-07-31) ===\namzn-20260630 false 2026 Q2 0001018724 12/31 P4Y0M P4Y0M http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2026#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://www.amazon.com/20260630#LeaseLiabilityNoncurrent http://www.amazon.com/20260630#LeaseLiabilityNoncurrent http://www.amazon.com/20260630#LeaseLiabilityNoncurrent http://www.amazon.com/20260630#LeaseLiabilityNoncurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent http://www.amazon.com/20260630#LeaseLiabilityNoncurrent http://www.amazon.com/20260630#LeaseLiabilityNoncurrent http://www.amazon.com/20260630#LeaseLiabilityNoncurrent http://www.amazon.com/20260630#LeaseLiabilityNoncurrent P2Y 50 339 203 728 109 xbrli:shares iso4217:USD iso4217:USD xbrli:shares utr:MWh xbrli:pure iso4217:EUR iso4217:CHF iso4217:GBP amzn:extension amzn:segment 0001018724 2026-01-01 2026-06-30 0001018724 us-gaap:CommonStockMember 2026-01-01 2026-06-30 0001018724 amzn:FloatingRateNotesDue2028Member 2026-01-01 2026-06-30 0001018724 amzn:A2.800NotesDue2028Member 2026-01-01 2026-06-30 0001018724 amzn:A3.100NotesDue2030Member 2026-01-01 2026-06-30 0001018724 amzn:A3.350NotesDue2032Member 2026-01-01 2026-06-30 0001018724 amzn:A3.700NotesDue2035Member 2026-01-01 2026-06-30 0001018724 amzn:A4.050NotesDue2039Member 2026-01-01 2026-06-30 0001018724 amzn:A4.450NotesDue2045Member 2026-01-01 2026-06-30 0001018724 amzn:A4.850NotesDue2064Member 2026-01-01 2026-06-30 0001018724 2026-07-22 0001018724 2025-03-31 0001018724 2026-03-31 0001018724 2024-12-31 0001018724 2025-12-31 0001018724 2024-06-30 0001018724 2025-06-30 0001018724 2025-04-01 2025-06-30 0001018724 2026-04-01 2026-06-30 0001018724 2025-01-01 2025-06-30 0001018724 2024-07-01 2025-06-30 0001018724 2025-07-01 2026-06-30 0001018724 2026-06-30 0001018724 us-gaap:ProductMember 2025-04-01 2025-06-30 0001018724 us-gaap:ProductMember 2026-04-01 2026-06-30 0001018724 us-gaap:ProductMember 2025-01-01 2025-06-30 0001018724 us-gaap:ProductMember 2026-01-01 2026-06-30 0001018724 us-gaap:ServiceMember 2025-04-01 2025-06-30 0001018724 us-gaap:ServiceMember 2026-04-01 2026-06-30 0001018724 us-gaap:ServiceMember 2025-01-01 2025-06-30 0001018724 us-gaap:ServiceMember 2026-01-01 2026-06-30 0001018724 amzn:IEEPATariffRefundMember 2026-04-01 2026-06-30 0001018724 srt:MaximumMember 2026-01-01 2026-06-30 0001018724 amzn:ElectricFuturePricesMember srt:MinimumMember us-gaap:FairValueInputsLevel3Member 2026-06-30 0001018724 amzn:ElectricFuturePricesMem",
+  "news_text": "RECENT NEWS FOR AMZN:\n========================================\n\n[Article 1]\nTitle  : Stock Market Today: Dow Jones, S&P 500 Futures Fall Ahead of Nvidia's Q3 Earnings\u2014 CBRS, AMZN, RCAT in Focus\u2026\nSummary: U.S. stock futures fell on Tuesday, as the Dow Jones, S&P 500, and Nasdaq 100 indices declined, following Monday's lower close.\nSource : Biztoc.com (2026-11-17)\n----------------------------------------\n\n[Article 2]\nTitle  : Anthropic hits $2 trillion market value in IPO debut; major indexes fall\nSummary: Anthropic's IPO is having a blockbuster first day following the AI lab's record-setting fundraising. Shares opened more than 30% above their offering price on Thursday at $111.50 a share, conferring a\nSource : Freerepublic.com (2026-11-19)\n----------------------------------------\n\n[Article 3]\nTitle  : risk-aware-trading-agents added to PyPI\nSummary: Risk-aware AI trading agents for US stocks, with news backtesting that cannot see the future: FOMC/CPI/VIX-aware market regimes, EMA 50/100/200 dip buying with earnings checks, cross-verified news (Fi\nSource : Pypi.org (2026-11-13)\n----------------------------------------\n\n[Article 4]\nTitle  : Amazon Stock Climbs 3.5% After JPMorgan Names It a Top AI Pick, Citing Faster AWS Growth and $1 Trillion Goal\nSummary: Amazon shares gained 3.5% after JPMorgan named the company a top artificial intelligence pick, citing expected AWS growth and improving returns on cloud and AI investment.\nSource : Ibtimes.com.au (2026-11-09)\n----------------------------------------"
+ }
+}
